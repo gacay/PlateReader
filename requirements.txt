@@ -1,0 +1,33 @@
+# Meridian plate reader
+#
+# Install:
+#   pip install -r requirements.txt
+#
+# Lower bounds are used rather than exact pins because the team runs macOS,
+# Windows, and Linux, and an exact pin on torch fails on at least one of them.
+# The versions listed are the ones the reported results were produced with.
+#
+# Verified with: Python 3.12.3, torch 2.13.0, opencv-python 4.13.0, numpy 2.4.4
+
+numpy>=1.26,<3
+scipy>=1.11
+pillow>=10.0
+matplotlib>=3.8
+opencv-python>=4.8
+torch>=2.1
+streamlit>=1.30
+pandas>=2.0
+pytest>=7.4
+
+# Notes for whoever hits an install problem:
+#
+# torch on a CPU-only machine
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# opencv on a headless server (no camera, no windows)
+#   Swap opencv-python for opencv-python-headless. The webcam will not run, but
+#   everything else will.
+#
+# Apple silicon
+#   Plain "pip install torch" is correct. src/model.py picks up the MPS device
+#   on its own. No extra flags.

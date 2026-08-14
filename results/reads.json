@@ -1,0 +1,9002 @@
+[
+  {
+    "condition": "clean",
+    "truth": "UDA433",
+    "read": "UDA433",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "EXD819",
+    "read": "1XD819",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NBA133",
+    "read": "IBA133",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QTA838",
+    "read": "QTA838",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NHO940",
+    "read": "I4O940",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YZF654",
+    "read": "YZR654",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "EGY511",
+    "read": "1GY511",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MDL594",
+    "read": "LDV594",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZBX781",
+    "read": "ZBX781",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MCR495",
+    "read": "LCR495",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "SGW103",
+    "read": "SGW103",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YJC316",
+    "read": "YJC316",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IOU525",
+    "read": "IOU525",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LGV419",
+    "read": "VGV419",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UFR327",
+    "read": "URR327",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MIU835",
+    "read": "LIU835",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YYB305",
+    "read": "YYB305",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MIC395",
+    "read": "LIC395",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GUP672",
+    "read": "GUP672",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IEH884",
+    "read": "I14884",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XSN965",
+    "read": "XSI965",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HEQ710",
+    "read": "41Q710",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DEU269",
+    "read": "D1U269",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CMM978",
+    "read": "CLL978",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IRA184",
+    "read": "IRA184",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YUK146",
+    "read": "YUK146",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FOA482",
+    "read": "ROA482",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QDU489",
+    "read": "QDU489",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GEL288",
+    "read": "G1V288",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ATK701",
+    "read": "ATK701",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LZJ303",
+    "read": "VZJ303",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "SCC718",
+    "read": "SCC718",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YEE782",
+    "read": "Y11782",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IQT638",
+    "read": "IQT638",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YXW346",
+    "read": "YXW346",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VUL787",
+    "read": "VUV787",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DHH150",
+    "read": "D44150",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "SRH930",
+    "read": "SR4930",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CWU031",
+    "read": "CWU031",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BKC834",
+    "read": "BKC834",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VPG829",
+    "read": "VPG829",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "SPH763",
+    "read": "SP4763",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DDV656",
+    "read": "DDV656",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NOX010",
+    "read": "IOX010",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MXK133",
+    "read": "LXK133",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GRO262",
+    "read": "GRO262",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IOH178",
+    "read": "IO4178",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DBU801",
+    "read": "DBU801",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YHF677",
+    "read": "Y4R677",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GMB260",
+    "read": "GLB260",
+    "correct": false,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MIZ746",
+    "read": "LIZ746",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WXZ872",
+    "read": "WXZ872",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GJG098",
+    "read": "GJG098",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BXK009",
+    "read": "BXK009",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "PQQ208",
+    "read": "PQQ208",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CFC913",
+    "read": "CRC913",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MDS399",
+    "read": "LDS399",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BTC699",
+    "read": "BTC699",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QKI353",
+    "read": "QKI353",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IME475",
+    "read": "IL1475",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YCA799",
+    "read": "YCA799",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DCR384",
+    "read": "DCR384",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ELC354",
+    "read": "1VC354",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FOR498",
+    "read": "ROR498",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "AVR412",
+    "read": "AVR412",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IDD824",
+    "read": "IDD824",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JTG534",
+    "read": "JTG534",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QPI016",
+    "read": "QPI016",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IBA524",
+    "read": "IBA524",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FXO868",
+    "read": "RXO868",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ADC280",
+    "read": "ADC280",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LSR262",
+    "read": "VSR262",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BJL053",
+    "read": "BJV053",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VHV158",
+    "read": "V4V158",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NTX232",
+    "read": "ITX232",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZZF602",
+    "read": "ZZR602",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XKZ634",
+    "read": "XKZ634",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FZW160",
+    "read": "RZW160",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "PHG754",
+    "read": "P4G754",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZHH036",
+    "read": "Z44036",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KIC458",
+    "read": "KIC458",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MVR501",
+    "read": "LVR501",
+    "correct": false,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IFS401",
+    "read": "IRS401",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "TNL569",
+    "read": "TIV569",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QDM934",
+    "read": "QDL934",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BWN088",
+    "read": "BWI088",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VXX356",
+    "read": "VXX356",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CVK951",
+    "read": "CVK951",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XJQ465",
+    "read": "XJQ465",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MWJ823",
+    "read": "LWJ823",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NVM299",
+    "read": "IVL299",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JMR044",
+    "read": "JLR044",
+    "correct": false,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GNZ995",
+    "read": "GIZ995",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "OOO387",
+    "read": "OOO387",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZZX214",
+    "read": "ZZX214",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QVU951",
+    "read": "QVU951",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YHV433",
+    "read": "Y4V433",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "EAB379",
+    "read": "1AB379",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YCO693",
+    "read": "YCO693",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WWM763",
+    "read": "WWL763",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "EUW016",
+    "read": "1UW016",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HFZ870",
+    "read": "4RZ870",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "RHD727",
+    "read": "R4D727",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VQR957",
+    "read": "VQR957",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "TXQ687",
+    "read": "TXQ687",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FXP743",
+    "read": "RXP743",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UIY873",
+    "read": "UIY873",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IOC434",
+    "read": "IOC434",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KKR122",
+    "read": "KKR122",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HMW231",
+    "read": "4LW231",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NNK876",
+    "read": "IIK876",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BGN690",
+    "read": "BGI690",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YSM705",
+    "read": "YSL705",
+    "correct": false,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JYM688",
+    "read": "JYL688",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZTH734",
+    "read": "ZT4734",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NPA656",
+    "read": "IPA656",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XFO298",
+    "read": "XRO298",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "AMS901",
+    "read": "ALS901",
+    "correct": false,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UNE720",
+    "read": "UI1720",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IMK375",
+    "read": "ILK375",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KYM464",
+    "read": "KYL464",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CPA805",
+    "read": "CPA805",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HUC003",
+    "read": "4UC003",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GAT232",
+    "read": "GAT232",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "PVD937",
+    "read": "PVD937",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WIY529",
+    "read": "WIY529",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "TXW124",
+    "read": "TXW124",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DSA496",
+    "read": "DSA496",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MWG193",
+    "read": "LWG193",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DWY491",
+    "read": "DWY491",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZSZ058",
+    "read": "ZSZ058",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NVL185",
+    "read": "IVV185",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ANP165",
+    "read": "AIP165",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UOW262",
+    "read": "UOW262",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XQU498",
+    "read": "XQU498",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YPO694",
+    "read": "YPO694",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KHC473",
+    "read": "K4C473",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YOS965",
+    "read": "YOS965",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "APK273",
+    "read": "APK273",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LZI549",
+    "read": "VZI549",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WIR083",
+    "read": "WIR083",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CHX678",
+    "read": "C4X678",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YHW777",
+    "read": "Y4W777",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ZAC436",
+    "read": "ZAC436",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WHJ957",
+    "read": "W4J957",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "RQL685",
+    "read": "RQV685",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LWO444",
+    "read": "VWO444",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HDX351",
+    "read": "4DX351",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XRY233",
+    "read": "XRY233",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "XPI989",
+    "read": "XPI989",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JDG435",
+    "read": "JDG435",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FJA824",
+    "read": "RJA824",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BBR427",
+    "read": "BBR427",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DAS477",
+    "read": "DAS477",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "OKF047",
+    "read": "OKR047",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DCM719",
+    "read": "DCL719",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UVB229",
+    "read": "UVB229",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JCH186",
+    "read": "JC4186",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "TTZ938",
+    "read": "TTZ938",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "MOO496",
+    "read": "LOO496",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JST091",
+    "read": "JST091",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YGU341",
+    "read": "YGU341",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "FHF812",
+    "read": "R4R812",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ANO974",
+    "read": "AIO974",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BHJ471",
+    "read": "B4J471",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VHI936",
+    "read": "V4I936",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "DRH242",
+    "read": "DR4242",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CBF499",
+    "read": "CBR499",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "JOD746",
+    "read": "JOD746",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IQR771",
+    "read": "IQR771",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "TBN594",
+    "read": "TBI594",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ACH990",
+    "read": "AC4990",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YVI902",
+    "read": "YVI902",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "PQU742",
+    "read": "PQU742",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "SNU717",
+    "read": "SIU717",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LNK512",
+    "read": "VIK512",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KNW746",
+    "read": "KIW746",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "YRB715",
+    "read": "YRB715",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IKD680",
+    "read": "IKD680",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VRO603",
+    "read": "VRO603",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "QLT770",
+    "read": "QVT770",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "GIR247",
+    "read": "GIR247",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WPD093",
+    "read": "WPD093",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WFJ808",
+    "read": "WRJ808",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NCH171",
+    "read": "IC4171",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "UEP484",
+    "read": "U1P484",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NPP378",
+    "read": "IPP378",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "EMG982",
+    "read": "1LG982",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "CIY658",
+    "read": "CIY658",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "IAJ499",
+    "read": "IAJ499",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VPE787",
+    "read": "VP1787",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "LKR867",
+    "read": "VKR867",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KGW396",
+    "read": "KGW396",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "HYN057",
+    "read": "4YI057",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "WZM627",
+    "read": "WZL627",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "BEQ951",
+    "read": "B1Q951",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "ODQ702",
+    "read": "ODQ702",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "NUE174",
+    "read": "IU1174",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "KTW615",
+    "read": "KTW615",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "clean",
+    "truth": "VRM578",
+    "read": "VRL578",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BTC343",
+    "read": "BTC343",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "XCN117",
+    "read": "XCV117",
+    "correct": false,
+    "confidence": 0.5307,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "FWJ005",
+    "read": "FWJ005",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZBJ556",
+    "read": "ZBJ556",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EHQ692",
+    "read": "14Q692",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "FFC969",
+    "read": "FFC969",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VHP923",
+    "read": "V4P923",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OUI740",
+    "read": "OUI740",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZOJ821",
+    "read": "ZOJ821",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OLS464",
+    "read": "ONS464",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OJG671",
+    "read": "OJG671",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HMS594",
+    "read": "4LS594",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "WJA640",
+    "read": "WJA640",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SVY097",
+    "read": "SVY097",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "JYZ395",
+    "read": "JYZ395",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HUG942",
+    "read": "4UG942",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UDU047",
+    "read": "UDU047",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BSL214",
+    "read": "BSN214",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "KXN232",
+    "read": "KXV232",
+    "correct": false,
+    "confidence": 0.5307,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZRL884",
+    "read": "ZRN884",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "FIP451",
+    "read": "FIP451",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OCE368",
+    "read": "OC1368",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LCZ604",
+    "read": "NCZ604",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "RDO549",
+    "read": "RDO549",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MUL137",
+    "read": "LUN137",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ATR593",
+    "read": "ATR593",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UCU746",
+    "read": "UCU746",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DEB047",
+    "read": "D1B047",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DDH826",
+    "read": "DD4826",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OLV869",
+    "read": "ONV869",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "XXE617",
+    "read": "XX1617",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TNI053",
+    "read": "TVI053",
+    "correct": false,
+    "confidence": 0.5307,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OOH515",
+    "read": "OO4515",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "RUL064",
+    "read": "RUN064",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GDO139",
+    "read": "GDO139",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ABZ532",
+    "read": "ABZ532",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZSG183",
+    "read": "ZSG183",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SGH529",
+    "read": "SG4529",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "AIE284",
+    "read": "AI1284",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZFD020",
+    "read": "ZFD020",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LZZ395",
+    "read": "NZZ395",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "AFI026",
+    "read": "AFI026",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QDX177",
+    "read": "QDX177",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YLQ917",
+    "read": "YNQ917",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QHT084",
+    "read": "Q4T084",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OUA076",
+    "read": "OUA076",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NVD771",
+    "read": "VVD771",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CKT212",
+    "read": "CKT212",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ITU985",
+    "read": "ITU985",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MTQ478",
+    "read": "LTQ478",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TND183",
+    "read": "TVD183",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NOH657",
+    "read": "VO4657",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MNX156",
+    "read": "LVX156",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "KVI527",
+    "read": "KVI527",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CCC161",
+    "read": "CCC161",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "XXL280",
+    "read": "XXN280",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SRR516",
+    "read": "SRR516",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LVY604",
+    "read": "NVY604",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TJL198",
+    "read": "TJN198",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GEV731",
+    "read": "G1V731",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LRL149",
+    "read": "NRN149",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HZN899",
+    "read": "4ZV899",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VUR094",
+    "read": "VUR094",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "AFI455",
+    "read": "AFI455",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "AFE961",
+    "read": "AF1961",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EXU018",
+    "read": "1XU018",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GMN752",
+    "read": "GLV752",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LJX599",
+    "read": "NJX599",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CBE290",
+    "read": "CB1290",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VCI767",
+    "read": "VCI767",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TON438",
+    "read": "TOV438",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DLN149",
+    "read": "DNV149",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "PQV403",
+    "read": "PQV403",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MTB034",
+    "read": "LTB034",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GYE445",
+    "read": "GY1445",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DAP622",
+    "read": "DAP622",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MRW388",
+    "read": "LRW388",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VZL160",
+    "read": "VZN160",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NAO159",
+    "read": "VAO159",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NSM641",
+    "read": "VSL641",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MAK297",
+    "read": "LAK297",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "WLC613",
+    "read": "WNC613",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NSM816",
+    "read": "VSL816",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "JXK352",
+    "read": "JXK352",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CQU188",
+    "read": "CQU188",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GYL523",
+    "read": "GYN523",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DEI329",
+    "read": "D1I329",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EYY127",
+    "read": "1YY127",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OYS979",
+    "read": "OYS979",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UUT552",
+    "read": "UUT552",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OCP744",
+    "read": "OCP744",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SBL814",
+    "read": "SBN814",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OOB054",
+    "read": "OOB054",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CUC998",
+    "read": "CUC998",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MOS807",
+    "read": "LOS807",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZSU359",
+    "read": "ZSU359",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "PQE071",
+    "read": "PQ1071",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZKW182",
+    "read": "ZKW182",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BHW778",
+    "read": "B4W778",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QTF554",
+    "read": "QTF554",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MNY590",
+    "read": "LVY590",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZUU515",
+    "read": "ZUU515",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DRV644",
+    "read": "DRV644",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "XVT251",
+    "read": "XVT251",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SVE546",
+    "read": "SV1546",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ETW148",
+    "read": "1TW148",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MUZ528",
+    "read": "LUZ528",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CUV685",
+    "read": "CUV685",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ALJ235",
+    "read": "ANJ235",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YPG322",
+    "read": "YPG322",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CJZ188",
+    "read": "CJZ188",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "XQB592",
+    "read": "XQB592",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TME229",
+    "read": "TL1229",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZFX706",
+    "read": "ZFX706",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LVX379",
+    "read": "NVX379",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "JYX738",
+    "read": "JYX738",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HJZ735",
+    "read": "4JZ735",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VSO746",
+    "read": "VSO746",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QQN239",
+    "read": "QQV239",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EIB758",
+    "read": "1IB758",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DWQ141",
+    "read": "DWQ141",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YFI782",
+    "read": "YFI782",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NCH750",
+    "read": "VC4750",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NBM853",
+    "read": "VBL853",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MCL305",
+    "read": "LCN305",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DWU522",
+    "read": "DWU522",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BJP277",
+    "read": "BJP277",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TAC043",
+    "read": "TAC043",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ERX986",
+    "read": "1RX986",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DYJ341",
+    "read": "DYJ341",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BHN971",
+    "read": "B4V971",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DPT808",
+    "read": "DPT808",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SHW246",
+    "read": "S4W246",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ATL396",
+    "read": "ATN396",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "FVV185",
+    "read": "FVV185",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CQR888",
+    "read": "CQR888",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "AMP065",
+    "read": "ALP065",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "IXA515",
+    "read": "IXA515",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HXV195",
+    "read": "4XV195",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EBL852",
+    "read": "1BN852",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YVO722",
+    "read": "YVO722",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CWY704",
+    "read": "CWY704",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GBZ305",
+    "read": "GBZ305",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "JQM874",
+    "read": "JQL874",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BYU345",
+    "read": "BYU345",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YBU541",
+    "read": "YBU541",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZLN676",
+    "read": "ZNV676",
+    "correct": false,
+    "confidence": 0.5307,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "KFP758",
+    "read": "KFP758",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "IZC616",
+    "read": "IZC616",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TFR451",
+    "read": "TFR451",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CKV447",
+    "read": "CKV447",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TWN275",
+    "read": "TWV275",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "OBX596",
+    "read": "OBX596",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "IUZ016",
+    "read": "IUZ016",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LQZ202",
+    "read": "NQZ202",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "TVZ702",
+    "read": "TVZ702",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CHY556",
+    "read": "C4Y556",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "SBT275",
+    "read": "SBT275",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LOY192",
+    "read": "NOY192",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QLM543",
+    "read": "QNL543",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "DAX278",
+    "read": "DAX278",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MRD447",
+    "read": "LRD447",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GTJ731",
+    "read": "GTJ731",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ECO271",
+    "read": "1CO271",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZVK518",
+    "read": "ZVK518",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "RJJ225",
+    "read": "RJJ225",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QHD323",
+    "read": "Q4D323",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "ZPA589",
+    "read": "ZPA589",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LOZ829",
+    "read": "NOZ829",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CCJ678",
+    "read": "CCJ678",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NYN912",
+    "read": "VYV912",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "KUC778",
+    "read": "KUC778",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "LEY892",
+    "read": "N1Y892",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YEN801",
+    "read": "Y1V801",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QEJ225",
+    "read": "Q1J225",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "WHL841",
+    "read": "W4N841",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "IGU842",
+    "read": "IGU842",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UJT818",
+    "read": "UJT818",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UFS922",
+    "read": "UFS922",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "VTX959",
+    "read": "VTX959",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BAC094",
+    "read": "BAC094",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UGY969",
+    "read": "UGY969",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "UAP844",
+    "read": "UAP844",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "PHZ647",
+    "read": "P4Z647",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "CWB276",
+    "read": "CWB276",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "POG592",
+    "read": "POG592",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "KWK562",
+    "read": "KWK562",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YLQ815",
+    "read": "YNQ815",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "HOD473",
+    "read": "4OD473",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "EDB469",
+    "read": "1DB469",
+    "correct": false,
+    "confidence": 0.9803,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "NHF595",
+    "read": "V4F595",
+    "correct": false,
+    "confidence": 0.5302,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "GYF787",
+    "read": "GYF787",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "PJP016",
+    "read": "PJP016",
+    "correct": true,
+    "confidence": 0.9854,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "QOH395",
+    "read": "QO4395",
+    "correct": false,
+    "confidence": 0.9783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "BBJ797",
+    "read": "BBJ797",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "JRA162",
+    "read": "JRA162",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "IXL650",
+    "read": "IXN650",
+    "correct": false,
+    "confidence": 0.7918,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "MBS835",
+    "read": "LBS835",
+    "correct": false,
+    "confidence": 0.7897,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "RJC687",
+    "read": "RJC687",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "blurred",
+    "truth": "YRI991",
+    "read": "YRI991",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "EDM558",
+    "read": "1DL558",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "YEG986",
+    "read": "Y1G986",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BBE578",
+    "read": "BB1578",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ETQ259",
+    "read": "1TQ259",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FMT495",
+    "read": "RLT495",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "WSJ705",
+    "read": "WSJ705",
+    "correct": true,
+    "confidence": 0.9968,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VDN940",
+    "read": "VDF940",
+    "correct": false,
+    "confidence": 0.4795,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IUZ993",
+    "read": "IUZ993",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SPF896",
+    "read": "SPR896",
+    "correct": false,
+    "confidence": 0.5584,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VHB913",
+    "read": "V4B913",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OKN263",
+    "read": "OKI263",
+    "correct": false,
+    "confidence": 0.78,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QYT702",
+    "read": "QYT702",
+    "correct": true,
+    "confidence": 0.9958,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RKV786",
+    "read": "RKV786",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FOR585",
+    "read": "ROR585",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TPG348",
+    "read": "TPG348",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HJY437",
+    "read": "4JY437",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "PLR441",
+    "read": "PVR441",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "MLY240",
+    "read": "LNY240",
+    "correct": false,
+    "confidence": 0.8083,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "WCL747",
+    "read": "WCV747",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "GRI842",
+    "read": "GRI842",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TXS330",
+    "read": "TXS330",
+    "correct": true,
+    "confidence": 0.9974,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UHB165",
+    "read": "U4B165",
+    "correct": false,
+    "confidence": 0.9906,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DVY208",
+    "read": "DVY208",
+    "correct": true,
+    "confidence": 0.9971,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NUP734",
+    "read": "IUP734",
+    "correct": false,
+    "confidence": 0.7801,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JUB193",
+    "read": "JUB193",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FNF067",
+    "read": "RIH067",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XJB049",
+    "read": "XJB049",
+    "correct": true,
+    "confidence": 0.9958,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "KJO887",
+    "read": "KJO887",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QOI315",
+    "read": "QOI315",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XOU420",
+    "read": "XOU420",
+    "correct": true,
+    "confidence": 0.995,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZJS329",
+    "read": "ZJS329",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NQK161",
+    "read": "IQK161",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "EPK304",
+    "read": "1PK304",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HOY454",
+    "read": "4OY454",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IUL301",
+    "read": "IUV301",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JFM841",
+    "read": "JRL841",
+    "correct": false,
+    "confidence": 0.5584,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LTH327",
+    "read": "VT4327",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OXT568",
+    "read": "OXT568",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "YRZ339",
+    "read": "YRZ339",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QOQ519",
+    "read": "QOQ519",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BRQ398",
+    "read": "BRQ398",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FKQ713",
+    "read": "RKQ713",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CQO072",
+    "read": "CQO072",
+    "correct": true,
+    "confidence": 0.9951,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OSB874",
+    "read": "OSB874",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "MIA391",
+    "read": "LIA391",
+    "correct": false,
+    "confidence": 0.9993,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NLW180",
+    "read": "IVW180",
+    "correct": false,
+    "confidence": 0.7717,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "PBJ622",
+    "read": "PBJ622",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LMO661",
+    "read": "VLO661",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ULD286",
+    "read": "UVD286",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XHA047",
+    "read": "X4A047",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RMH375",
+    "read": "RL4375",
+    "correct": false,
+    "confidence": 0.9928,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IGX106",
+    "read": "IGX106",
+    "correct": true,
+    "confidence": 0.9955,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HGC190",
+    "read": "4GC190",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TVW030",
+    "read": "TVW030",
+    "correct": true,
+    "confidence": 0.9955,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OHR302",
+    "read": "O4R302",
+    "correct": false,
+    "confidence": 0.9864,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HXS599",
+    "read": "4XS599",
+    "correct": false,
+    "confidence": 0.9694,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HJE836",
+    "read": "4J1836",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IBR926",
+    "read": "IBR926",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BLU685",
+    "read": "BNU685",
+    "correct": false,
+    "confidence": 0.7593,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NEJ628",
+    "read": "I1J628",
+    "correct": false,
+    "confidence": 0.7717,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HHJ270",
+    "read": "44J270",
+    "correct": false,
+    "confidence": 0.986,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NRQ263",
+    "read": "IRQ263",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "GKU175",
+    "read": "GKU175",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RXG046",
+    "read": "RXG046",
+    "correct": true,
+    "confidence": 0.9966,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CGZ983",
+    "read": "CGZ983",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "GKJ033",
+    "read": "GKJ033",
+    "correct": true,
+    "confidence": 0.996,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XYP393",
+    "read": "XYP393",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HRK467",
+    "read": "4RK467",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JIL877",
+    "read": "JIV877",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZXP535",
+    "read": "ZXP535",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NBS320",
+    "read": "VBS320",
+    "correct": false,
+    "confidence": 0.5799,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RSS642",
+    "read": "RSS642",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "KHM937",
+    "read": "K4L937",
+    "correct": false,
+    "confidence": 0.9685,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IYP772",
+    "read": "IYP772",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FEX872",
+    "read": "R1X872",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QBC006",
+    "read": "QBC006",
+    "correct": true,
+    "confidence": 0.9966,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UHC203",
+    "read": "U4C203",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LBT977",
+    "read": "VBT977",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ARR600",
+    "read": "ARR600",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RJA862",
+    "read": "RJA862",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DQE339",
+    "read": "DQ1339",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LIZ615",
+    "read": "VIZ615",
+    "correct": false,
+    "confidence": 0.783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OSH341",
+    "read": "OS4341",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CMM687",
+    "read": "CLL687",
+    "correct": false,
+    "confidence": 0.9984,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UAW217",
+    "read": "UAW217",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UZK918",
+    "read": "UZK918",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HGW974",
+    "read": "4GW974",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CVI890",
+    "read": "CVI890",
+    "correct": true,
+    "confidence": 0.9969,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "KAG926",
+    "read": "KAG926",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JFS396",
+    "read": "JHS396",
+    "correct": false,
+    "confidence": 0.985,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "MYX218",
+    "read": "LYX218",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BDN315",
+    "read": "BDI315",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "YKA477",
+    "read": "YKA477",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LRM629",
+    "read": "VRL629",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CYT431",
+    "read": "CYT431",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IEM265",
+    "read": "I1L265",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DCA475",
+    "read": "DCA475",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DEC267",
+    "read": "D1C267",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DAC581",
+    "read": "DAC581",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "MAJ661",
+    "read": "LAJ661",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SQF622",
+    "read": "SQR622",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JIP212",
+    "read": "JIP212",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "INJ715",
+    "read": "IIJ715",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HXU799",
+    "read": "4XU799",
+    "correct": false,
+    "confidence": 0.9912,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ODE406",
+    "read": "OD1406",
+    "correct": false,
+    "confidence": 0.8528,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TMZ575",
+    "read": "TLZ575",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UTE459",
+    "read": "UT1459",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "PKF654",
+    "read": "PKR654",
+    "correct": false,
+    "confidence": 0.5657,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SZH564",
+    "read": "SZ4564",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LDS398",
+    "read": "VDS398",
+    "correct": false,
+    "confidence": 0.783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VYR073",
+    "read": "VYR073",
+    "correct": true,
+    "confidence": 0.9957,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZJW167",
+    "read": "ZJW167",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UJH426",
+    "read": "UJ4426",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "COT796",
+    "read": "COT796",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RBZ589",
+    "read": "RBZ589",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DYH529",
+    "read": "DY4529",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SUV656",
+    "read": "SUV656",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ADI388",
+    "read": "ADI388",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OLM798",
+    "read": "OVL798",
+    "correct": false,
+    "confidence": 0.783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LAP146",
+    "read": "VAP146",
+    "correct": false,
+    "confidence": 0.783,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DXE545",
+    "read": "DX1545",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZGQ757",
+    "read": "ZGQ757",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OXW751",
+    "read": "OXW751",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BZW105",
+    "read": "BZW105",
+    "correct": true,
+    "confidence": 0.9955,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VZF382",
+    "read": "VZR382",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "KRN736",
+    "read": "KRI736",
+    "correct": false,
+    "confidence": 0.7677,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FUV660",
+    "read": "RUV660",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OSN603",
+    "read": "OSI603",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IYW191",
+    "read": "IYW191",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LKG714",
+    "read": "VKG714",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QUK969",
+    "read": "QUK969",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SDL579",
+    "read": "SDV579",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VWZ499",
+    "read": "VWZ499",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VEK134",
+    "read": "V1K134",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FLW286",
+    "read": "RNW286",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TES662",
+    "read": "T1S662",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "URW282",
+    "read": "URW282",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JEF579",
+    "read": "J1R579",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LAP236",
+    "read": "VAP236",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NVP677",
+    "read": "IVP677",
+    "correct": false,
+    "confidence": 0.7533,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CSA340",
+    "read": "CSA340",
+    "correct": true,
+    "confidence": 0.9964,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HRJ279",
+    "read": "4RJ279",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RQD914",
+    "read": "RQD914",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RYB783",
+    "read": "RYB783",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DXU340",
+    "read": "DXU340",
+    "correct": true,
+    "confidence": 0.9973,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ILC713",
+    "read": "IVC713",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZXS596",
+    "read": "ZXS596",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "TEZ330",
+    "read": "T1Z330",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RIT825",
+    "read": "RIT825",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JSI812",
+    "read": "JSI812",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BIU223",
+    "read": "BIU223",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "WKH672",
+    "read": "WK4672",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UNM711",
+    "read": "UIL711",
+    "correct": false,
+    "confidence": 0.7717,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QXI577",
+    "read": "QXI577",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SAY175",
+    "read": "SAY175",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZRM363",
+    "read": "ZRL363",
+    "correct": false,
+    "confidence": 0.9984,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "IKJ589",
+    "read": "IKJ589",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SPZ500",
+    "read": "SPZ500",
+    "correct": true,
+    "confidence": 0.995,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UZO012",
+    "read": "UZO012",
+    "correct": true,
+    "confidence": 0.9955,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OAN324",
+    "read": "OAI324",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ICU541",
+    "read": "ICU541",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VUF064",
+    "read": "VUR064",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "NUC103",
+    "read": "IUC103",
+    "correct": false,
+    "confidence": 0.6763,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CES387",
+    "read": "C1S387",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "AWK162",
+    "read": "AWK162",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "CHM111",
+    "read": "C4L111",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LJE622",
+    "read": "VJ1622",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "QSA927",
+    "read": "QSA927",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XGU269",
+    "read": "XGU269",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "GCD219",
+    "read": "GCD219",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LNK234",
+    "read": "VIK234",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HRT994",
+    "read": "4RT994",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "VJG898",
+    "read": "VJG898",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XMJ037",
+    "read": "XLJ037",
+    "correct": false,
+    "confidence": 0.9954,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DHP918",
+    "read": "D4P918",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LKE696",
+    "read": "VK1696",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "RVF710",
+    "read": "RVR710",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "AIG006",
+    "read": "AIG006",
+    "correct": true,
+    "confidence": 0.9954,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UWQ666",
+    "read": "UWQ666",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "URR924",
+    "read": "URR924",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JCQ328",
+    "read": "JCQ328",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "MSU146",
+    "read": "LSU146",
+    "correct": false,
+    "confidence": 0.9985,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "BHC617",
+    "read": "B4C617",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "JVX210",
+    "read": "JVX210",
+    "correct": true,
+    "confidence": 0.9971,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "WAF758",
+    "read": "WAR758",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "FLE410",
+    "read": "RV1410",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZNI814",
+    "read": "ZII814",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "POQ507",
+    "read": "POQ507",
+    "correct": true,
+    "confidence": 0.9818,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LFI191",
+    "read": "VRI191",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "XQA003",
+    "read": "XQA003",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "PLM220",
+    "read": "PVL220",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "HKH654",
+    "read": "4K4654",
+    "correct": false,
+    "confidence": 0.9585,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "SLD802",
+    "read": "SVD802",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "ZQB617",
+    "read": "ZQB617",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "YJK187",
+    "read": "YJK187",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "LGJ949",
+    "read": "VGJ949",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "OLS738",
+    "read": "OVS738",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "EAN038",
+    "read": "1AE038",
+    "correct": false,
+    "confidence": 0.5706,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "UWA506",
+    "read": "UWA506",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "noisy",
+    "truth": "DGQ367",
+    "read": "DGQ367",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EWI103",
+    "read": "EWI103",
+    "correct": true,
+    "confidence": 0.9852,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QNW571",
+    "read": "QNW571",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QEU619",
+    "read": "QEU619",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NVE344",
+    "read": "NVE344",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZMW557",
+    "read": "ZMW557",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CGE912",
+    "read": "CGE912",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "OOK618",
+    "read": "OOK618",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "YGO474",
+    "read": "YGO474",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CFZ490",
+    "read": "CFZ490",
+    "correct": true,
+    "confidence": 0.9942,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KEC356",
+    "read": "KEC356",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VJI206",
+    "read": "VJI206",
+    "correct": true,
+    "confidence": 0.9867,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RXR317",
+    "read": "RXR317",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZED003",
+    "read": "ZED003",
+    "correct": true,
+    "confidence": 0.9858,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MLV199",
+    "read": "MLV199",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CAC372",
+    "read": "CAC372",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZKD070",
+    "read": "ZKD070",
+    "correct": true,
+    "confidence": 0.9853,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SNX670",
+    "read": "SNX670",
+    "correct": true,
+    "confidence": 0.9843,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NFL324",
+    "read": "NFL324",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EBT993",
+    "read": "EBT993",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PNR701",
+    "read": "PNR701",
+    "correct": true,
+    "confidence": 0.992,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ENG838",
+    "read": "ENG838",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MZW578",
+    "read": "MZW578",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "LSQ564",
+    "read": "LSQ564",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KTH040",
+    "read": "KTH040",
+    "correct": true,
+    "confidence": 0.9827,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PQL932",
+    "read": "PQL932",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VHI803",
+    "read": "VHI803",
+    "correct": true,
+    "confidence": 0.9654,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZML223",
+    "read": "ZML223",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZXW590",
+    "read": "ZXW590",
+    "correct": true,
+    "confidence": 0.9907,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "LSS293",
+    "read": "LSS293",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZPR427",
+    "read": "ZPR427",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BHT308",
+    "read": "BHT308",
+    "correct": true,
+    "confidence": 0.9956,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KTG252",
+    "read": "KTG252",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KBA292",
+    "read": "KBA292",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QLC569",
+    "read": "QLC569",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JKE267",
+    "read": "JKE267",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FWR953",
+    "read": "FWR953",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FMJ422",
+    "read": "FMJ422",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "WSM902",
+    "read": "WSM902",
+    "correct": true,
+    "confidence": 0.9802,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZTH917",
+    "read": "ZTH917",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XCH552",
+    "read": "XCH552",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CWV570",
+    "read": "CWV570",
+    "correct": true,
+    "confidence": 0.9944,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "HWC541",
+    "read": "HWC541",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BMO626",
+    "read": "BLO626",
+    "correct": false,
+    "confidence": 0.7233,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MLR617",
+    "read": "MLR617",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SUY327",
+    "read": "SUY327",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BJA541",
+    "read": "BJA541",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FMF181",
+    "read": "FMF181",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TPW062",
+    "read": "TPW062",
+    "correct": true,
+    "confidence": 0.969,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NFB153",
+    "read": "NFB153",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NWR844",
+    "read": "NWR844",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DBM987",
+    "read": "DBM987",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "LAN149",
+    "read": "DAN149",
+    "correct": false,
+    "confidence": 0.5571,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DAG241",
+    "read": "DAG241",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DJZ677",
+    "read": "DJZ677",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ICU862",
+    "read": "ICU862",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MLF704",
+    "read": "MLF704",
+    "correct": true,
+    "confidence": 0.9971,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IHI902",
+    "read": "IHI902",
+    "correct": true,
+    "confidence": 0.9814,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VDC586",
+    "read": "VDC586",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SHR068",
+    "read": "SHR068",
+    "correct": true,
+    "confidence": 0.997,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RVP937",
+    "read": "RVP937",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MWB898",
+    "read": "MWB898",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VTE172",
+    "read": "VTE172",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FGZ320",
+    "read": "FGZ320",
+    "correct": true,
+    "confidence": 0.979,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VNG294",
+    "read": "VNG294",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XZC168",
+    "read": "XZC168",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KIQ709",
+    "read": "KIQ709",
+    "correct": true,
+    "confidence": 0.9839,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZND622",
+    "read": "ZND622",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SYD191",
+    "read": "SYD191",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RLN467",
+    "read": "RLN467",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PBF462",
+    "read": "PBF462",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VWM065",
+    "read": "VWM065",
+    "correct": true,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BXP450",
+    "read": "BXP450",
+    "correct": true,
+    "confidence": 0.9877,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZJJ471",
+    "read": "ZJJ471",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "HEJ754",
+    "read": "HEJ754",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TUC373",
+    "read": "TUC373",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NXP850",
+    "read": "NXP850",
+    "correct": true,
+    "confidence": 0.9964,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FCJ862",
+    "read": "FCJ862",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QSA233",
+    "read": "QSA233",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "HBO053",
+    "read": "HBO053",
+    "correct": true,
+    "confidence": 0.9875,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "OQM103",
+    "read": "OQM103",
+    "correct": true,
+    "confidence": 0.9855,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TOF798",
+    "read": "TOF798",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FIX140",
+    "read": "FIX140",
+    "correct": true,
+    "confidence": 0.9838,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FSY333",
+    "read": "FSY333",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IUN800",
+    "read": "IUN800",
+    "correct": true,
+    "confidence": 0.9953,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EUF903",
+    "read": "EUF903",
+    "correct": true,
+    "confidence": 0.9879,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZJW466",
+    "read": "ZJW466",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "OIG748",
+    "read": "OIG748",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MSD085",
+    "read": "MSD085",
+    "correct": true,
+    "confidence": 0.9954,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TTJ417",
+    "read": "TTJ417",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IUK444",
+    "read": "IUK444",
+    "correct": true,
+    "confidence": 0.9998,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QYH096",
+    "read": "QYH096",
+    "correct": true,
+    "confidence": 0.9789,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VEX074",
+    "read": "VEX074",
+    "correct": true,
+    "confidence": 0.9864,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NMM099",
+    "read": "NMM099",
+    "correct": true,
+    "confidence": 0.9844,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KXW387",
+    "read": "KXW387",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VLQ428",
+    "read": "VLQ428",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DPE482",
+    "read": "DPE482",
+    "correct": true,
+    "confidence": 0.9994,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KUC353",
+    "read": "KUC353",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JNZ554",
+    "read": "JNZ554",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ODP099",
+    "read": "ODP099",
+    "correct": true,
+    "confidence": 0.9835,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CPG816",
+    "read": "CPG816",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NBE235",
+    "read": "NBE235",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SOE521",
+    "read": "SO1521",
+    "correct": false,
+    "confidence": 0.9859,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UFK007",
+    "read": "UFK007",
+    "correct": true,
+    "confidence": 0.9852,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "YYF927",
+    "read": "YYF927",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "YCE966",
+    "read": "YCE966",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PMA083",
+    "read": "PMA083",
+    "correct": true,
+    "confidence": 0.9819,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "AKY830",
+    "read": "AKY830",
+    "correct": true,
+    "confidence": 0.9664,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UXH354",
+    "read": "UXH354",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MQS421",
+    "read": "MQS421",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JJO898",
+    "read": "JJO898",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VEK753",
+    "read": "VEK753",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZMA332",
+    "read": "ZMA332",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ASQ215",
+    "read": "ASQ215",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZBM489",
+    "read": "ZBM489",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BVD001",
+    "read": "BVD001",
+    "correct": true,
+    "confidence": 0.9964,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MDR472",
+    "read": "MDR472",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VUA461",
+    "read": "VUA461",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ITT261",
+    "read": "ITT261",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TDJ117",
+    "read": "TDJ117",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "GYI835",
+    "read": "GYI835",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JFB873",
+    "read": "JFB873",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PKH001",
+    "read": "PKH001",
+    "correct": true,
+    "confidence": 0.9872,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SVP218",
+    "read": "SVP218",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XDI374",
+    "read": "XDI374",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BDF045",
+    "read": "BDF045",
+    "correct": true,
+    "confidence": 0.987,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KNX110",
+    "read": "KNX110",
+    "correct": true,
+    "confidence": 0.9996,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EVU255",
+    "read": "EVU255",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "TIX155",
+    "read": "TIX155",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MMO467",
+    "read": "MMO467",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UZF120",
+    "read": "UZF120",
+    "correct": true,
+    "confidence": 0.9998,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FDN979",
+    "read": "FDN979",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FTM590",
+    "read": "FTM590",
+    "correct": true,
+    "confidence": 0.9937,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XEP716",
+    "read": "XEP716",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CIU508",
+    "read": "CIU508",
+    "correct": true,
+    "confidence": 0.98,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SXS358",
+    "read": "SXS358",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "WTD637",
+    "read": "WTD637",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VUM289",
+    "read": "VUM289",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UFQ772",
+    "read": "UFQ772",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PKH540",
+    "read": "PK4540",
+    "correct": false,
+    "confidence": 0.9807,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RUM631",
+    "read": "RUM631",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZSO177",
+    "read": "ZSO177",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "PXU016",
+    "read": "PXU016",
+    "correct": true,
+    "confidence": 0.9964,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RRA199",
+    "read": "RRA199",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QRG755",
+    "read": "QRG755",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "HOK899",
+    "read": "HOK899",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VLW711",
+    "read": "VLW711",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "HAK548",
+    "read": "4AK548",
+    "correct": false,
+    "confidence": 0.531,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "WDB272",
+    "read": "WDB272",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XXN149",
+    "read": "XXN149",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DMG735",
+    "read": "DMG735",
+    "correct": true,
+    "confidence": 0.9996,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NBU917",
+    "read": "NBU917",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "SQE708",
+    "read": "SQE708",
+    "correct": true,
+    "confidence": 0.9822,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RNS782",
+    "read": "RNS782",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FXE169",
+    "read": "FXE169",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KQM693",
+    "read": "KQM693",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KJO226",
+    "read": "KJO226",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XQJ858",
+    "read": "XQJ858",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "GGT452",
+    "read": "GGT452",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UFQ851",
+    "read": "UFQ851",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RPS968",
+    "read": "RPS968",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NZA810",
+    "read": "NZA810",
+    "correct": true,
+    "confidence": 0.9882,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BVB342",
+    "read": "BVB342",
+    "correct": true,
+    "confidence": 0.9982,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VIE043",
+    "read": "VIE043",
+    "correct": true,
+    "confidence": 0.9835,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "BLO198",
+    "read": "BLO198",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "XUR638",
+    "read": "XUR638",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZWJ066",
+    "read": "ZWJ066",
+    "correct": true,
+    "confidence": 0.9969,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZVK800",
+    "read": "ZVK800",
+    "correct": true,
+    "confidence": 0.9855,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "GTY735",
+    "read": "GTY735",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RXT334",
+    "read": "RXT334",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VCF281",
+    "read": "VCF281",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "NIR422",
+    "read": "NIR422",
+    "correct": true,
+    "confidence": 0.9985,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IAK720",
+    "read": "IAK720",
+    "correct": true,
+    "confidence": 0.9905,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "KTB947",
+    "read": "KTB947",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RLC583",
+    "read": "RLC583",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QCZ826",
+    "read": "QCZ826",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "MCL335",
+    "read": "MCL335",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JGY987",
+    "read": "IGY987",
+    "correct": false,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "YUA157",
+    "read": "YUA157",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UTT305",
+    "read": "UTT305",
+    "correct": true,
+    "confidence": 0.9822,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ZDM484",
+    "read": "ZDM484",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "QYL887",
+    "read": "QYD887",
+    "correct": false,
+    "confidence": 0.5571,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JUG581",
+    "read": "IUG581",
+    "correct": false,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "FYR801",
+    "read": "FYR801",
+    "correct": true,
+    "confidence": 0.9939,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UYG613",
+    "read": "UYG613",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "WXY612",
+    "read": "WXY612",
+    "correct": true,
+    "confidence": 0.7241,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "WKB110",
+    "read": "WKB110",
+    "correct": true,
+    "confidence": 0.9946,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IRC934",
+    "read": "IRC934",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "OUM650",
+    "read": "OUM650",
+    "correct": true,
+    "confidence": 0.9798,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "DRA919",
+    "read": "DRA919",
+    "correct": true,
+    "confidence": 0.9344,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "CLQ144",
+    "read": "CLQ144",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "JYO660",
+    "read": "JYO660",
+    "correct": true,
+    "confidence": 0.9953,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RHE684",
+    "read": "RHE684",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EJV508",
+    "read": "EJV508",
+    "correct": true,
+    "confidence": 0.9868,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "EDB099",
+    "read": "EDB099",
+    "correct": true,
+    "confidence": 0.9958,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "RCJ353",
+    "read": "RCJ353",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "UQE223",
+    "read": "UQE223",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IGD290",
+    "read": "IGD290",
+    "correct": true,
+    "confidence": 0.9378,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "ROU814",
+    "read": "ROU814",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "IDG975",
+    "read": "IDG975",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "tilted",
+    "truth": "VUH149",
+    "read": "VUH149",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GKP759",
+    "read": "GKP759",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "VJW929",
+    "read": "VJW929",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SLZ562",
+    "read": "SVZ562",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AKH364",
+    "read": "AK4364",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LEV577",
+    "read": "V1V577",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OLY478",
+    "read": "OVY478",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DFU914",
+    "read": "DRU914",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ERG411",
+    "read": "1RG411",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AQU099",
+    "read": "AQU099",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MYS308",
+    "read": "LYS308",
+    "correct": false,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IRR725",
+    "read": "IRR725",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MHY942",
+    "read": "L4Y942",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OQQ165",
+    "read": "OQQ165",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QAV392",
+    "read": "QAV392",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YQE722",
+    "read": "YQ1722",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SSV275",
+    "read": "SSV275",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BHY731",
+    "read": "B4Y731",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ILH038",
+    "read": "IV4038",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZLM770",
+    "read": "ZVL770",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BUK184",
+    "read": "BUK184",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XIS892",
+    "read": "XIS892",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MUM591",
+    "read": "LUL591",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QIM386",
+    "read": "QIL386",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LLP790",
+    "read": "VVP790",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QEO231",
+    "read": "Q1O231",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QUI322",
+    "read": "QUI322",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FLT136",
+    "read": "RVT136",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZKX177",
+    "read": "ZKX177",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "PGS260",
+    "read": "PGS260",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HBE992",
+    "read": "4B1992",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "EUQ092",
+    "read": "1UQ092",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BFI286",
+    "read": "BRI286",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TSU041",
+    "read": "TSU041",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GOT772",
+    "read": "GOT772",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HNT292",
+    "read": "4IT292",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TVQ425",
+    "read": "TVQ425",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OTS136",
+    "read": "OTS136",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MED038",
+    "read": "L1D038",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QVN291",
+    "read": "QVI291",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FPT908",
+    "read": "RPT908",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QYD172",
+    "read": "QYD172",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TRA686",
+    "read": "TRA686",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LBW863",
+    "read": "VBW863",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZPZ659",
+    "read": "ZPZ659",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZXY916",
+    "read": "ZXY916",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "EIP314",
+    "read": "1IP314",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TRN430",
+    "read": "TRI430",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "WXZ098",
+    "read": "WXZ098",
+    "correct": true,
+    "confidence": 0.9963,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DQA635",
+    "read": "DQA635",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "NLD269",
+    "read": "IVD269",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IIR695",
+    "read": "IIR695",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TIV636",
+    "read": "TIV636",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RZR725",
+    "read": "RZR725",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RRP449",
+    "read": "RRP449",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LYW621",
+    "read": "VYW621",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XHO213",
+    "read": "X4O213",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QMZ589",
+    "read": "QLZ589",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "WVW026",
+    "read": "WVW026",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UAZ127",
+    "read": "UAZ127",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TNC143",
+    "read": "TIC143",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LCT066",
+    "read": "VCT066",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TUQ490",
+    "read": "TUQ490",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YFU770",
+    "read": "YRU770",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GVZ843",
+    "read": "GVZ843",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BZT883",
+    "read": "BZT883",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TFV053",
+    "read": "TRV053",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UAF146",
+    "read": "UAR146",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LVM693",
+    "read": "VVL693",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QAX118",
+    "read": "QAX118",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "JXR955",
+    "read": "JXR955",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IHT376",
+    "read": "I4T376",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SAI268",
+    "read": "SAI268",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DRC845",
+    "read": "DRC845",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DZQ489",
+    "read": "DZQ489",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IWO697",
+    "read": "IWO697",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YHY577",
+    "read": "Y4Y577",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SAP141",
+    "read": "SAP141",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MUZ335",
+    "read": "LUZ335",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "NLQ804",
+    "read": "IVQ804",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HJC651",
+    "read": "4JC651",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RFP553",
+    "read": "RRP553",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SIF373",
+    "read": "SIR373",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HXH433",
+    "read": "4X4433",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GHT521",
+    "read": "G4T521",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DCV790",
+    "read": "DCV790",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YRB759",
+    "read": "YRB759",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KPS472",
+    "read": "KPS472",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YQI639",
+    "read": "YQI639",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "EBQ678",
+    "read": "1BQ678",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BQL627",
+    "read": "BQV627",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DWQ750",
+    "read": "DWQ750",
+    "correct": true,
+    "confidence": 0.9963,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AVG691",
+    "read": "AVG691",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KLT428",
+    "read": "KVT428",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IHI795",
+    "read": "I4I795",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LFP636",
+    "read": "VRP636",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "WYL564",
+    "read": "WYV564",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OFS293",
+    "read": "ORS293",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DXI386",
+    "read": "DXI386",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MGE270",
+    "read": "LG1270",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FNP288",
+    "read": "RIP288",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XKZ744",
+    "read": "XKZ744",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RSB612",
+    "read": "RSB612",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BGI717",
+    "read": "BGI717",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XKI558",
+    "read": "XKI558",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RZI506",
+    "read": "RZI506",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DLV939",
+    "read": "DVV939",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SUU824",
+    "read": "SUU824",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LKV877",
+    "read": "VKV877",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "CMT472",
+    "read": "CLT472",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FUZ569",
+    "read": "RUZ569",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SMC125",
+    "read": "SLC125",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HKK449",
+    "read": "4KK449",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UMI759",
+    "read": "ULI759",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QON220",
+    "read": "QOI220",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "EXH413",
+    "read": "1X4413",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FMD117",
+    "read": "RLD117",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RBA681",
+    "read": "RBA681",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DIT216",
+    "read": "DIT216",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "JHH472",
+    "read": "J44472",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "EQF005",
+    "read": "1QR005",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KPO848",
+    "read": "KPO848",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OEW829",
+    "read": "O1W829",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TOU968",
+    "read": "TOU968",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UUR457",
+    "read": "UUR457",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RHZ174",
+    "read": "R4Z174",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LNI240",
+    "read": "VII240",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AQY254",
+    "read": "AQY254",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "PRA774",
+    "read": "PRA774",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AYN493",
+    "read": "AYI493",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZAR536",
+    "read": "ZAR536",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RNM326",
+    "read": "RIL326",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MHI163",
+    "read": "L4I163",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QYZ944",
+    "read": "QYZ944",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UXR463",
+    "read": "UXR463",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "CFE417",
+    "read": "CR1417",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TOI973",
+    "read": "TOI973",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KAE080",
+    "read": "KA1080",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "FDJ427",
+    "read": "RDJ427",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XAH120",
+    "read": "XA4120",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "PGK647",
+    "read": "PGK647",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "LOW051",
+    "read": "VOW051",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YEB461",
+    "read": "Y1B461",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RPF346",
+    "read": "RPR346",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ADY367",
+    "read": "ADY367",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HXB371",
+    "read": "4XB371",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QVG764",
+    "read": "QVG764",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KFU088",
+    "read": "KRU088",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DIP435",
+    "read": "DIP435",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BVG136",
+    "read": "BVG136",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KAF491",
+    "read": "KAR491",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MZH009",
+    "read": "LZ4009",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZWP925",
+    "read": "ZWP925",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YCH271",
+    "read": "YC4271",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "VTK005",
+    "read": "VTK005",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UEW812",
+    "read": "U1W812",
+    "correct": false,
+    "confidence": 0.9869,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "PHK857",
+    "read": "P4K857",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XGA652",
+    "read": "XGA652",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IBP784",
+    "read": "IBP784",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RWP392",
+    "read": "RWP392",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RLK749",
+    "read": "RVK749",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RFC827",
+    "read": "RRC827",
+    "correct": false,
+    "confidence": 0.7448,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "JIR570",
+    "read": "JIR570",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YUQ620",
+    "read": "YUQ620",
+    "correct": true,
+    "confidence": 0.9961,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TLY935",
+    "read": "TVY935",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XCV863",
+    "read": "XCV863",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QVP829",
+    "read": "QVP829",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "JKN511",
+    "read": "JKI511",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QVC022",
+    "read": "QVC022",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BGD731",
+    "read": "BGD731",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "BSU678",
+    "read": "BSU678",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TWS405",
+    "read": "TWS405",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HTW103",
+    "read": "4TW103",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UPC705",
+    "read": "UPC705",
+    "correct": true,
+    "confidence": 0.9962,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RXN509",
+    "read": "RXI509",
+    "correct": false,
+    "confidence": 0.7886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "IQB141",
+    "read": "IQB141",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GQD138",
+    "read": "GQD138",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "MGG839",
+    "read": "LGG839",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UFR861",
+    "read": "URR861",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "YUS576",
+    "read": "YUS576",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "DFZ286",
+    "read": "DRZ286",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QKV289",
+    "read": "QKV289",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OLK855",
+    "read": "OVK855",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "NYU659",
+    "read": "IYU659",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "HSR368",
+    "read": "4SR368",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "XIL776",
+    "read": "XIV776",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "AXB490",
+    "read": "AXB490",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QEJ043",
+    "read": "Q1J043",
+    "correct": false,
+    "confidence": 0.9886,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "GKA488",
+    "read": "GKA488",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "RSS210",
+    "read": "RSS210",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "OLE245",
+    "read": "OV1245",
+    "correct": false,
+    "confidence": 0.6139,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SHH441",
+    "read": "S44441",
+    "correct": false,
+    "confidence": 0.9893,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "SMS315",
+    "read": "SLS315",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "ZPF791",
+    "read": "ZPR791",
+    "correct": false,
+    "confidence": 0.5825,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "TUJ096",
+    "read": "TUJ096",
+    "correct": true,
+    "confidence": 0.9967,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "CYB556",
+    "read": "CYB556",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "NDY390",
+    "read": "IDY390",
+    "correct": false,
+    "confidence": 0.7881,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "UYU604",
+    "read": "UYU604",
+    "correct": true,
+    "confidence": 0.9963,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "QBK892",
+    "read": "QBK892",
+    "correct": true,
+    "confidence": 1.0,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "KQW320",
+    "read": "KQW320",
+    "correct": true,
+    "confidence": 0.9963,
+    "cut_ok": true,
+    "used_fallback": false
+  },
+  {
+    "condition": "dim",
+    "truth": "VXM799",
+    "read": "VXL799",
+    "correct": false,
+    "confidence": 0.9988,
+    "cut_ok": true,
+    "used_fallback": false
+  }
+]

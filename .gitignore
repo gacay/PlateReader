@@ -1,0 +1,40 @@
+# Data and weights stay out of Git. A .ipynb with an embedded 550 MB dataset is
+# a merge conflict nobody wants to resolve during sprint 2.
+data/raw/*
+data/plates/*
+data/processed/*
+data/fonts/*
+models/*.pt
+results/captures/*
+
+# Keep the folders themselves so a clean clone has somewhere to write.
+!data/raw/.gitkeep
+!data/plates/.gitkeep
+!data/processed/.gitkeep
+!data/fonts/.gitkeep
+!models/.gitkeep
+!results/captures/.gitkeep
+
+# Results we DO commit, because the report quotes them.
+!results/*.csv
+!results/*.json
+!results/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+conda_env/
+.pytest_cache/
+*.egg-info/
+
+# Notebook output. Clear outputs before committing so diffs stay readable.
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db

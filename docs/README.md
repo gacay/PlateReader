@@ -33,8 +33,9 @@ thing and hands the next stage a different thing.
 
 ## Results, report, and presentation
 
-Written to help build understanding and the final deliverables. Numbers in the
-drafts are current placeholders until the real EMNIST run.
+Written to help build understanding and the final deliverables. Re-run
+`python -m src.evaluate` and `python -m src.decide` after training so the drafts
+quote your own run's numbers.
 
 These live in [presentationInfo/](presentationInfo/).
 

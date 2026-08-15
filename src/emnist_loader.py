@@ -14,8 +14,9 @@ are handled here.
    See fonts_dataset.py.
 
 Run:
-    python -m src.emnist_loader --download
-    python -m src.emnist_loader --build
+    python -m src.emnist_loader --download    # fetch the raw archives (~550 MB)
+    python -m src.emnist_loader --emnist      # chars_emnist.npz (handwriting)
+    python -m src.emnist_loader --plate       # chars_plate_font.npz (plate font)
 """
 
 import argparse
@@ -134,12 +135,16 @@ def assert_orientation(images: np.ndarray, labels: np.ndarray) -> None:
     Prove the characters are upright, so the fix cannot quietly disappear.
 
     A digit 1 has almost all of its ink in the middle columns. If the images
-    were still sideways, that ink would sit in the middle rows instead. This
-    check compares the two and raises if the picture is on its side.
+    were still sideways, that ink would sit in the middle rows instead. We
+    fail fast on insufficient data too, so a corrupted download cannot slip
+    past this check by giving us no samples to test.
     """
     ones = images[labels == BYCLASS_ORDER.index("1")]
     if len(ones) < 20:
-        return
+        raise AssertionError(
+            f"Only {len(ones)} '1' samples found. EMNIST ByClass should have "
+            "thousands; the archive is probably corrupt. Re-run --download."
+        )
     sample = ones[:200].astype(np.float32)
     col_spread = sample.sum(axis=1).std(axis=1).mean()   # spread across columns
     row_spread = sample.sum(axis=2).std(axis=1).mean()   # spread across rows
@@ -153,13 +158,16 @@ def assert_orientation(images: np.ndarray, labels: np.ndarray) -> None:
 # Class handling
 # ---------------------------------------------------------------------------
 def filter_to_plate_classes(images: np.ndarray, labels: np.ndarray,
-                            fold_lowercase: bool = True) -> Tuple[np.ndarray, np.ndarray]:
+                            fold_lowercase: bool = False) -> Tuple[np.ndarray, np.ndarray]:
     """
     Keep the 36 classes a plate can contain and relabel them 0 to 35.
 
-    Lowercase letters are folded into their capital by default. A lowercase a
-    is still an A on a plate, and folding gives the rare letters more samples,
-    which helps problem 2. Set fold_lowercase to False to drop them instead.
+    Lowercase letters are DROPPED by default. EMNIST lowercase glyphs are
+    visually different shapes from their capitals ('a' vs 'A', 'e' vs 'E',
+    'r' vs 'R'), so folding them under the capital label teaches the model
+    two competing shapes for the same class and hurts accuracy on printed
+    plate letters, which are always uppercase. Pass fold_lowercase=True to
+    fold them anyway (the old default, kept for the ablation).
     """
     new_labels = np.full(len(labels), -1, dtype=np.int64)
     for old_idx, char in enumerate(BYCLASS_ORDER):
@@ -236,18 +244,45 @@ def split(images: np.ndarray, labels: np.ndarray,
 # ---------------------------------------------------------------------------
 # Build step
 # ---------------------------------------------------------------------------
-def build(fold_lowercase: bool = True, balance: bool = True,
+def apply_normalize(images: np.ndarray) -> np.ndarray:
+    """
+    Run every image through the same stage-5 pipeline live crops use.
+
+    This is the fix for a distribution mismatch: the plate-font set is already
+    normalized before it is cached (see fonts_dataset.build), but EMNIST bytes
+    used to go into the training set raw. That meant the emnist models trained
+    on one distribution and scored on another, since every live plate crop
+    goes through normalize_char. Fitting the ink into a 20x20 box centered by
+    mass here closes the gap.
+
+    Output is uint8 in the same shape the rest of the loader expects, so
+    train.to_tensor rescales EMNIST and fonts identically.
+    """
+    from .normalize import normalize_char
+
+    out = np.zeros_like(images, dtype=np.uint8)
+    for i in range(len(images)):
+        norm = normalize_char(images[i])                 # ~[-1, 1] float32
+        out[i] = np.clip((norm * 0.5 + 0.5) * 255.0, 0, 255).astype(np.uint8)
+        if i and i % 20_000 == 0:
+            print(f"    normalized {i}/{len(images)}")
+    return out
+
+
+def build(fold_lowercase: bool = False, balance: bool = True,
           with_fonts: bool = True, fonts_only: bool = False,
           per_class: int = 500, target: int = None, seed: int = SEED,
-          out_name: str = "chars.npz") -> None:
+          out_name: str = "chars_emnist.npz") -> None:
     """
-    Run the whole of stage 2 and write the tensors to data/processed.
+    Run the whole of stage 2 and write one training set to data/processed.
 
-    This is the one command in the README that rebuilds the dataset.
+    Two callers, two datasets (see main):
+      - with_fonts=False writes the EMNIST handwriting set (chars_emnist.npz).
+      - fonts_only=True writes the plate-font set (chars_plate_font.npz), built
+        purely from characters rendered in the licence-plate typeface.
 
-    fonts_only skips EMNIST entirely and trains on rendered characters. It is
-    there so the rest of the pipeline can be tested while the 550 MB EMNIST
-    download is still running. A fonts-only model is not the deliverable.
+    Keeping them separate is deliberate: it lets us train one pair of models on
+    handwriting and another on plate letters and compare the two head to head.
     """
     if fonts_only:
         from .fonts_dataset import load_or_build
@@ -281,6 +316,9 @@ def build(fold_lowercase: bool = True, balance: bool = True,
     rare = sorted(counts.items(), key=lambda kv: kv[1])[:5]
     print("  rarest classes before balancing:", ", ".join(f"{c}={n}" for c, n in rare))
 
+    print("  normalizing EMNIST through the live-inference pipeline")
+    images = apply_normalize(images)
+
     if with_fonts:
         from .fonts_dataset import load_or_build
         font_x, font_y = load_or_build(per_class, seed)
@@ -301,11 +339,11 @@ def build(fold_lowercase: bool = True, balance: bool = True,
     print(f"\nWritten to {out}")
 
 
-def load_processed(name: str = "chars.npz"):
+def load_processed(name: str = "chars_emnist.npz"):
     """Read back what build() wrote. Raises a clear error if it is missing."""
     path = PROCESSED / name
     if not path.exists():
-        hint = "--font-model" if name == "chars_font.npz" else "--build"
+        hint = "--plate" if name == "chars_plate_font.npz" else "--emnist"
         raise SystemExit(
             f"{path} not found.\nRun: python -m src.emnist_loader {hint}"
         )
@@ -314,39 +352,43 @@ def load_processed(name: str = "chars.npz"):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="EMNIST download and dataset build.")
-    parser.add_argument("--download", action="store_true", help="fetch the raw archives")
-    parser.add_argument("--build", action="store_true", help="build data/processed/chars.npz")
-    parser.add_argument("--no-fonts", action="store_true", help="skip printed font characters")
-    parser.add_argument("--no-balance", action="store_true", help="skip class balancing")
-    parser.add_argument("--drop-lowercase", action="store_true",
-                        help="drop lowercase instead of folding into capitals")
-    parser.add_argument("--fonts-only", action="store_true",
-                        help="build from rendered fonts alone, for testing before EMNIST arrives")
-    parser.add_argument("--font-model", action="store_true",
-                        help="build data/processed/chars_font.npz, a font-heavy set of "
-                             "printed characters for the CNN (Plate Font) model")
-    parser.add_argument("--per-class", type=int, default=500,
-                        help="rendered samples per class when fonts are used")
+    parser = argparse.ArgumentParser(
+        description="Build the two training sets: EMNIST handwriting and plate-font letters."
+    )
+    parser.add_argument("--download", action="store_true", help="fetch the raw EMNIST archives")
+    parser.add_argument("--emnist", action="store_true",
+                        help="build data/processed/chars_emnist.npz: EMNIST handwriting only, "
+                             "the training set for mlp_emnist and cnn_emnist")
+    parser.add_argument("--plate", action="store_true",
+                        help="build data/processed/chars_plate_font.npz: characters rendered in "
+                             "the licence-plate font, the training set for the plate_font models")
+    parser.add_argument("--no-balance", action="store_true", help="skip class balancing (--emnist)")
+    parser.add_argument("--fold-lowercase", action="store_true",
+                        help="fold lowercase samples into capitals instead of dropping them "
+                             "(--emnist). Off by default: EMNIST lowercase shapes differ from "
+                             "the capitals plates use.")
+    parser.add_argument("--per-class", type=int, default=900,
+                        help="rendered samples per class for the plate-font set (--plate)")
     parser.add_argument("--target", type=int, default=None,
-                        help="cap/floor each class to this many samples when balancing "
-                             "(default: the median count). Lower it to train faster on real EMNIST.")
+                        help="cap/floor each class to this many samples when balancing EMNIST "
+                             "(default: the median count). Lower it to train faster.")
     args = parser.parse_args()
 
     if args.download:
         download()
-    if args.font_model:
-        # Printed-font specialist dataset: rendered fonts only, more per class.
-        per_class = args.per_class if args.per_class != 500 else 900
-        build(fonts_only=True, per_class=per_class, out_name="chars_font.npz")
-    if args.build or args.fonts_only:
-        build(fold_lowercase=not args.drop_lowercase,
+    if args.emnist:
+        # Pure handwriting: EMNIST only, no printed fonts mixed in, so the
+        # emnist models are a clean "handwriting" baseline to contrast with the
+        # plate-font models.
+        build(fold_lowercase=args.fold_lowercase,
               balance=not args.no_balance,
-              with_fonts=not args.no_fonts,
-              fonts_only=args.fonts_only,
-              per_class=args.per_class,
-              target=args.target)
-    if not any([args.download, args.build, args.fonts_only, args.font_model]):
+              with_fonts=False,
+              target=args.target,
+              out_name="chars_emnist.npz")
+    if args.plate:
+        # Pure plate lettering: characters rendered in the licence-plate font.
+        build(fonts_only=True, per_class=args.per_class, out_name="chars_plate_font.npz")
+    if not any([args.download, args.emnist, args.plate]):
         parser.print_help()
 
 

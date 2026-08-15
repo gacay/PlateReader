@@ -29,27 +29,25 @@ DIGITS = "0123456789"
 
 def find_font(size: int) -> ImageFont.FreeTypeFont:
     """
-    Load a bold sans font.
+    Load the real licence-plate typeface used to draw every generated plate.
 
-    We use the copy of DejaVu Sans Bold that ships inside matplotlib. That
-    means no font download step and the same glyphs on every machine, which
-    matters because 5 people are running this on 3 operating systems.
+    Generic fonts (DejaVu, Arial) were removed on purpose: the whole project now
+    trains and scores on the actual plate font, so the fake plates must use it
+    too. The same file trains the plate models (fonts_dataset.available_fonts),
+    which is deliberate here since this is the typeface we want to read well.
+
+    Raises if the .ttf is missing, because there is no sensible fallback.
     """
-    import matplotlib
-    from pathlib import Path
+    from .config import ROOT
+    from .fonts_dataset import PLATE_FONT
 
-    candidates = [
-        Path(matplotlib.__file__).parent / "mpl-data" / "fonts" / "ttf" / "DejaVuSans-Bold.ttf",
-        Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
-        Path("C:/Windows/Fonts/arialbd.ttf"),
-        Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
-    ]
-    for path in candidates:
-        if path.exists():
-            return ImageFont.truetype(str(path), size)
-    raise FileNotFoundError(
-        "No bold font found. Install matplotlib, or point find_font at a .ttf on your machine."
-    )
+    path = ROOT / PLATE_FONT
+    if not path.exists():
+        raise FileNotFoundError(
+            f"Plate font not found at {path}.\n"
+            "Put LicensePlateUSA.ttf in assets/fonts/ (see assets/fonts/NOTICE.md)."
+        )
+    return ImageFont.truetype(str(path), size)
 
 
 def random_plate_text(layout: str = PLATE_LAYOUT, rng: random.Random = random) -> str:

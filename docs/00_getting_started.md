@@ -113,26 +113,24 @@ missing.
 
 ### You don't have to wait 550 MB to start working
 
-The download is big and the rest of the pipeline does not care where the
-character images came from. So while EMNIST downloads (or if you just want to
-test the plumbing), build a dataset from rendered fonts instead:
+The plate-font models need no EMNIST at all, so you can build their data and
+train them while the archive downloads:
 
 ```
 # macOS / Linux
-python3 -m src.emnist_loader --fonts-only --per-class 300
-python3 -m src.train --model cnn --epochs 6
+python3 -m src.emnist_loader --plate --per-class 300
+python3 -m src.train --model cnn_plate_font --epochs 6
 
 # Windows
-python -m src.emnist_loader --fonts-only --per-class 300
-python -m src.train --model cnn --epochs 6
+python -m src.emnist_loader --plate --per-class 300
+python -m src.train --model cnn_plate_font --epochs 6
 ```
 
-This draws printed characters in code and trains on those alone. It is enough to
-run the whole pipeline end to end, take screenshots, and check that nothing is
-broken. **It is not the deliverable.** A model trained only on rendered fonts
-has not been tested against real handwriting variety, so always retrain on
-EMNIST before reporting any number. See
-[02_character_data.md](02_character_data.md) for why the fonts exist at all.
+This renders characters in the plate font and trains on them. It gives you a
+working reader end to end, and `cnn_plate_font` is the model we recommend anyway.
+The EMNIST models are what you add once the download finishes, so the results
+table can compare handwriting against plate letters. See
+[02_character_data.md](02_character_data.md) for why the two sets are separate.
 
 ## The full rebuild, in order
 
@@ -141,16 +139,16 @@ scored model:
 
 ```
 # macOS / Linux
-python3 -m src.emnist_loader --download     # get the data (skip if already done)
-python3 -m src.generate_plates              # draw our own test plates
-python3 -m src.emnist_loader --build        # writes data/processed/chars.npz
-python3 -m src.train --model cnn            # writes models/cnn.pt
+python3 -m src.emnist_loader --download      # get the data (skip if already done)
+python3 -m src.generate_plates               # draw our own test plates
+python3 -m src.emnist_loader --plate         # chars_plate_font.npz, plate letters
+python3 -m src.train --model cnn_plate_font  # models/cnn_plate_font.pt
 
 # Windows (same commands, use python)
 python -m src.emnist_loader --download
 python -m src.generate_plates
-python -m src.emnist_loader --build
-python -m src.train --model cnn
+python -m src.emnist_loader --plate
+python -m src.train --model cnn_plate_font
 ```
 
 Or run all of it, plus scoring, with one command:
@@ -165,13 +163,13 @@ python scripts/setup_all.py
 
 Useful flags on that script:
 
-- `--fonts-only` skips the 550 MB download and builds from rendered fonts.
-- `--skip-download` if the files are already in `data/raw/`.
-- `--model both` (the default) trains the MLP baseline, the CNN, and the CNN
-  (Plate Font) specialist, building the font-heavy `chars_font.npz` for the last
-  one automatically. Use `--model cnn`, `mlp`, or `cnn_font` for just one.
-- `--target 4000` caps each class when balancing real EMNIST, so training stays
-  to a few minutes instead of tens of minutes.
+- `--skip-download` if the EMNIST files are already in `data/raw/`.
+- `--plate-only` trains just the two plate-font models. It needs no EMNIST, so
+  it is the fast way to get a working reader while the download runs.
+- `--target 4000` caps each class when balancing EMNIST, so training stays to a
+  few minutes instead of tens of minutes.
+- `--epochs`, `--plates`, and `--per-class` tune training length, the number of
+  test plates per condition, and the plate-font samples per class.
 
 It stops on the first failure and prints what broke, so a bad step is obvious
 instead of quietly producing an empty dataset.
@@ -255,7 +253,7 @@ fails, stop and fix it before trusting any accuracy number. Details in
 ```
 data/raw/         EMNIST archives, downloaded, not committed  <- the #1 question
 data/plates/      generated test plates, one folder per condition
-data/processed/   chars.npz, written by the build step
+data/processed/   chars_emnist.npz, written by the build step
 data/fonts/       cached rendered characters
 models/           trained weights (.pt)
 results/          metrics, charts, confusion matrix, webcam captures

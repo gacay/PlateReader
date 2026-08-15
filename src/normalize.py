@@ -20,16 +20,30 @@ from scipy import ndimage
 from .config import IMG_SIZE, INK_BOX, PIXEL_MEAN, PIXEL_STD
 
 
-def to_ink_on_black(gray: np.ndarray) -> np.ndarray:
+def to_ink_on_black(gray: np.ndarray, assume_ink_on_black: bool = True) -> np.ndarray:
     """
     Make sure the ink is bright and the background is dark.
 
-    EMNIST stores characters as white on black. A photo of a plate is usually
-    dark ink on a light background, so it needs inverting. We decide by looking
-    at the border pixels: if the edge of the crop is brighter than the middle,
-    the image is the wrong way round.
+    Every stage that feeds this module already produces white ink on black: the
+    threshold in stage 3 (segment.to_binary) forces that polarity for a plate
+    photo, and the font renderer draws white on a black canvas. So by default we
+    trust that contract (assume_ink_on_black=True) and do not touch the image.
+
+    Why not always re-guess from the crop? The old guess compared the border of
+    the crop to its middle and inverted when the border was brighter. That misfires
+    on a bold, box-filling letter (M, N, H, E, F, L): its strokes run right along
+    the edges of the tight bounding box, so the border is mostly ink and the letter
+    gets inverted even though it was already correct. An inverted M reads as a V,
+    an inverted H as an I. There is no reliable way to recover polarity from such a
+    crop, because the letter genuinely fills its own border, so the safe choice is
+    to resolve polarity once, upstream, and trust it here.
+
+    Pass assume_ink_on_black=False to opt into the best-effort border guess for a
+    raw image of unknown polarity (a non-box-filling shape, where the guess works).
     """
     gray = gray.astype(np.float32)
+    if assume_ink_on_black:
+        return gray
     if gray.max() > gray.min():
         border = np.concatenate([gray[0, :], gray[-1, :], gray[:, 0], gray[:, -1]])
         if border.mean() > gray.mean():
@@ -108,14 +122,19 @@ def center_by_mass(img: np.ndarray, size: int = IMG_SIZE) -> np.ndarray:
     return field
 
 
-def normalize_char(gray: np.ndarray) -> np.ndarray:
+def normalize_char(gray: np.ndarray, assume_ink_on_black: bool = True) -> np.ndarray:
     """
     Run the full stage 5 pipeline on one character crop.
 
     Returns a 28 by 28 float32 array with values roughly between -1 and 1.
     This is the only function the rest of the codebase should call.
+
+    Input is expected to be white ink on a black background, which every caller
+    in the pipeline already provides. Pass assume_ink_on_black=False only for a
+    raw image of unknown polarity; see to_ink_on_black for why the guess is not
+    safe to run on a tight crop of a box-filling letter.
     """
-    img = to_ink_on_black(np.asarray(gray))
+    img = to_ink_on_black(np.asarray(gray), assume_ink_on_black=assume_ink_on_black)
 
     # Scale to 0..1 before the geometry work so the threshold in crop_to_ink
     # means the same thing for an 8-bit photo and a float tensor.
@@ -141,8 +160,8 @@ def normalize_char(gray: np.ndarray) -> np.ndarray:
     return img.astype(np.float32)
 
 
-def batch_normalize(chars) -> np.ndarray:
+def batch_normalize(chars, assume_ink_on_black: bool = True) -> np.ndarray:
     """Run normalize_char over a list of crops and stack the results."""
     if len(chars) == 0:
         return np.zeros((0, IMG_SIZE, IMG_SIZE), dtype=np.float32)
-    return np.stack([normalize_char(c) for c in chars])
+    return np.stack([normalize_char(c, assume_ink_on_black=assume_ink_on_black) for c in chars])

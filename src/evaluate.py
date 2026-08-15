@@ -10,7 +10,7 @@ retraining fixes it.
 
 Run:
     python -m src.evaluate
-    python -m src.evaluate --model mlp --condition clean
+    python -m src.evaluate --model cnn_plate_font --condition clean
 """
 
 import argparse
@@ -22,8 +22,9 @@ from pathlib import Path
 
 import numpy as np
 
-from .config import CLASSES, NUM_CLASSES, PLATES, RESULTS
+from .config import CLASSES, NUM_CLASSES, PLATE_LAYOUT, PLATES, RESULTS
 from .infer import read_plate
+from .model import DEFAULT_MODEL, MODEL_NAMES
 from .train import git_commit
 
 
@@ -40,13 +41,19 @@ def load_manifest(condition: str = None):
     return rows
 
 
-def score(model_name: str = "cnn", condition: str = None, limit: int = None):
+def score(model_name: str = DEFAULT_MODEL, condition: str = None,
+          limit: int = None, layout: str = PLATE_LAYOUT):
     """
     Read every plate in the manifest and tally the results.
 
     Character accuracy is computed only on plates where the cutting step
     produced the right number of crops. Mixing the two would let a cutting bug
     masquerade as a model problem.
+
+    The generated plates all follow PLATE_LAYOUT, so we pass that to the
+    reader by default. This is a realistic operating condition: production
+    plates in a given jurisdiction have a known layout, and the reader should
+    use it. Pass layout="" to score without the constraint (for ablation).
     """
     rows = load_manifest(condition)
     if limit:
@@ -62,7 +69,7 @@ def score(model_name: str = "cnn", condition: str = None, limit: int = None):
     for row in rows:
         truth = row["text"]
         cond = row["condition"]
-        read = read_plate(PLATES / row["file"], model_name)
+        read = read_plate(PLATES / row["file"], model_name, layout=layout or None)
 
         stats = per_condition[cond]
         stats["plates"] += 1
@@ -157,12 +164,15 @@ def save_confusion_chart(confusion: np.ndarray, path: Path):
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Score the reader on the generated plates.")
-    parser.add_argument("--model", choices=["mlp", "cnn", "cnn_font"], default="cnn")
+    parser.add_argument("--model", choices=MODEL_NAMES, default=DEFAULT_MODEL)
     parser.add_argument("--condition", type=str, default=None)
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--layout", type=str, default=PLATE_LAYOUT,
+                        help='slot pattern for layout-aware decoding. Pass "" to disable.')
     args = parser.parse_args()
 
-    per_condition, confusion, reads = score(args.model, args.condition, args.limit)
+    per_condition, confusion, reads = score(args.model, args.condition,
+                                            args.limit, args.layout)
     table = summarise(per_condition)
 
     print(f"\nModel: {args.model}\n")

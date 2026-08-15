@@ -62,9 +62,21 @@ PLATE_LAYOUT = "LLLDDD"
 SEED = 42
 BATCH_SIZE = 64
 LEARNING_RATE = 0.001
-EPOCHS = 8
+WEIGHT_DECAY = 1e-4     # small L2 penalty to keep weights honest
+EPOCHS = 20             # more headroom; early stopping cuts it short if val plateaus
+PATIENCE = 5            # epochs without val improvement before we stop
 VAL_FRACTION = 0.1
 TEST_FRACTION = 0.1
+
+# Per-epoch augmentation applied to the training set. Small on purpose: the
+# glyph shape is the signal, so we perturb position and softness but do not
+# scramble the character.
+AUG_ROTATION = 6                # ± degrees
+AUG_TRANSLATE = 0.08            # fraction of image side
+AUG_SCALE = (0.90, 1.10)
+AUG_BLUR_P = 0.30
+AUG_NOISE_P = 0.30
+AUG_NOISE_STD = 0.04            # in the normalized [-1, 1] range
 
 # ---------------------------------------------------------------------------
 # Inference and the business rule

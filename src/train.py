@@ -6,8 +6,8 @@ a line in the model comparison table. Every number the report quotes has to come
 from a file this script wrote, not from a screenshot of a terminal.
 
 Run:
-    python -m src.train --model cnn
-    python -m src.train --model mlp --epochs 5
+    python -m src.train --model cnn_plate_font
+    python -m src.train --model mlp_emnist --epochs 5
 """
 
 import argparse
@@ -24,14 +24,19 @@ from pathlib import Path
 import numpy as np
 import torch
 import torch.nn as nn
-from torch.utils.data import DataLoader, TensorDataset
+from torch.utils.data import DataLoader, Dataset, TensorDataset
+from torchvision.transforms import v2 as T
 
 from .config import (
-    BATCH_SIZE, EPOCHS, LEARNING_RATE, MODELS as MODELS_DIR, PIXEL_MEAN,
-    PIXEL_STD, RESULTS, SEED,
+    AUG_BLUR_P, AUG_NOISE_P, AUG_NOISE_STD, AUG_ROTATION, AUG_SCALE,
+    AUG_TRANSLATE, BATCH_SIZE, EPOCHS, LEARNING_RATE, MODELS as MODELS_DIR,
+    PATIENCE, PIXEL_MEAN, PIXEL_STD, RESULTS, SEED, WEIGHT_DECAY,
 )
 from .emnist_loader import load_processed
-from .model import DATASET_FOR_MODEL, build_model, count_parameters, get_device
+from .model import (
+    DATASET_FOR_MODEL, DEFAULT_MODEL, MODEL_NAMES, build_model, count_parameters,
+    get_device,
+)
 
 
 def git_commit() -> str:
@@ -98,6 +103,46 @@ def to_tensor(images: np.ndarray, labels: np.ndarray) -> TensorDataset:
     return TensorDataset(x, y)
 
 
+class AugmentingDataset(Dataset):
+    """
+    Training dataset that perturbs each sample fresh every epoch.
+
+    Real plates arrive rotated a few degrees, shifted by a couple of pixels,
+    slightly blurred by the camera, and speckled with sensor noise. Training
+    on static images teaches a model that has never seen any of those, so it
+    picks up spurious cues (e.g. the exact pixel a stroke starts on) and
+    fails on real captures. Augmentation forces it to learn the shape.
+
+    Fill value is -1.0 because the tensors are already normalized to roughly
+    [-1, 1], and -1 is the black background.
+    """
+
+    def __init__(self, images: np.ndarray, labels: np.ndarray):
+        x = torch.from_numpy(images.astype(np.float32) / 255.0)
+        x = (x - PIXEL_MEAN) / PIXEL_STD
+        self.x = x.unsqueeze(1)                               # (N, 1, 28, 28)
+        self.y = torch.from_numpy(labels.astype(np.int64))
+        self.affine = T.RandomAffine(
+            degrees=AUG_ROTATION,
+            translate=(AUG_TRANSLATE, AUG_TRANSLATE),
+            scale=AUG_SCALE,
+            fill=-1.0,
+        )
+        self.blur = T.RandomApply(
+            [T.GaussianBlur(kernel_size=3, sigma=(0.1, 1.2))], p=AUG_BLUR_P
+        )
+
+    def __len__(self) -> int:
+        return len(self.y)
+
+    def __getitem__(self, idx: int):
+        img = self.affine(self.x[idx])
+        img = self.blur(img)
+        if torch.rand(()) < AUG_NOISE_P:
+            img = img + torch.randn_like(img) * AUG_NOISE_STD
+        return img, self.y[idx]
+
+
 @torch.no_grad()
 def evaluate(model: nn.Module, loader: DataLoader, criterion, device) -> tuple:
     """Run the model over a loader and return average loss and accuracy."""
@@ -112,7 +157,7 @@ def evaluate(model: nn.Module, loader: DataLoader, criterion, device) -> tuple:
     return total_loss / max(seen, 1), correct / max(seen, 1)
 
 
-def train(model_name: str = "cnn", epochs: int = EPOCHS,
+def train(model_name: str = DEFAULT_MODEL, epochs: int = EPOCHS,
           batch_size: int = BATCH_SIZE, lr: float = LEARNING_RATE,
           seed: int = SEED) -> dict:
     """Train one model and write its weights, its log, and its summary row."""
@@ -120,12 +165,16 @@ def train(model_name: str = "cnn", epochs: int = EPOCHS,
     device = get_device()
     print(f"Device: {device}")
 
-    dataset = DATASET_FOR_MODEL.get(model_name, "chars.npz")
+    dataset = DATASET_FOR_MODEL[model_name]
     (tr_x, tr_y), (va_x, va_y), (te_x, te_y) = load_processed(dataset)
     print(f"Dataset: {dataset}")
     print(f"Train {len(tr_y)}, validation {len(va_y)}, test {len(te_y)}")
 
-    train_loader = DataLoader(to_tensor(tr_x, tr_y), batch_size=batch_size, shuffle=True)
+    # A seeded generator makes the shuffle reproducible run to run, so the
+    # accuracy numbers in the report can be compared apples to apples.
+    loader_gen = torch.Generator().manual_seed(seed)
+    train_loader = DataLoader(AugmentingDataset(tr_x, tr_y),
+                              batch_size=batch_size, shuffle=True, generator=loader_gen)
     val_loader = DataLoader(to_tensor(va_x, va_y), batch_size=256, shuffle=False)
     test_loader = DataLoader(to_tensor(te_x, te_y), batch_size=256, shuffle=False)
 
@@ -133,17 +182,24 @@ def train(model_name: str = "cnn", epochs: int = EPOCHS,
     params = count_parameters(model)
     print(f"Model: {model_name}, {params:,} learnable parameters")
 
-    criterion = nn.NLLLoss()
-    optimizer = torch.optim.Adam(model.parameters(), lr=lr)
+    # CrossEntropyLoss is log_softmax+NLL fused; the model returns raw logits
+    # and this is numerically more stable than doing softmax by hand.
+    criterion = nn.CrossEntropyLoss()
+    optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=WEIGHT_DECAY)
+    # Cosine anneal takes the learning rate from `lr` down toward 0 across the
+    # run. Early epochs cover ground quickly, later epochs settle into a
+    # minimum instead of bouncing over it.
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=epochs)
 
     log_path = RESULTS / f"train_log_{model_name}.csv"
     weights_path = MODELS_DIR / f"{model_name}.pt"
     best_val = 0.0
+    epochs_since_best = 0
     started = time.time()
 
     with open(log_path, "w", newline="") as fh:
         writer = csv.writer(fh)
-        writer.writerow(["epoch", "train_loss", "train_acc", "val_loss", "val_acc", "seconds"])
+        writer.writerow(["epoch", "train_loss", "train_acc", "val_loss", "val_acc", "lr", "seconds"])
 
         for epoch in range(1, epochs + 1):
             epoch_start = time.time()
@@ -165,18 +221,27 @@ def train(model_name: str = "cnn", epochs: int = EPOCHS,
             train_loss = running_loss / seen
             train_acc = correct / seen
             val_loss, val_acc = evaluate(model, val_loader, criterion, device)
+            current_lr = optimizer.param_groups[0]["lr"]
+            scheduler.step()
             elapsed = time.time() - epoch_start
 
             writer.writerow([epoch, f"{train_loss:.4f}", f"{train_acc:.4f}",
-                             f"{val_loss:.4f}", f"{val_acc:.4f}", f"{elapsed:.1f}"])
+                             f"{val_loss:.4f}", f"{val_acc:.4f}",
+                             f"{current_lr:.5f}", f"{elapsed:.1f}"])
             print(f"epoch {epoch:>2}  train {train_acc:.4f}  val {val_acc:.4f}  "
-                  f"loss {train_loss:.4f}  {elapsed:.1f}s")
+                  f"loss {train_loss:.4f}  lr {current_lr:.5f}  {elapsed:.1f}s")
 
             # Keep the best weights, not the last ones. The last epoch is often
             # slightly overfit compared to the best one.
             if val_acc > best_val:
                 best_val = val_acc
+                epochs_since_best = 0
                 torch.save(model.state_dict(), weights_path)
+            else:
+                epochs_since_best += 1
+                if epochs_since_best >= PATIENCE:
+                    print(f"No val improvement in {PATIENCE} epochs; stopping early.")
+                    break
 
     total_time = time.time() - started
     model.load_state_dict(torch.load(weights_path, map_location=device))
@@ -257,7 +322,7 @@ def update_comparison(summary: dict) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train the character classifier.")
-    parser.add_argument("--model", choices=["mlp", "cnn", "cnn_font"], default="cnn")
+    parser.add_argument("--model", choices=MODEL_NAMES, default=DEFAULT_MODEL)
     parser.add_argument("--epochs", type=int, default=EPOCHS)
     parser.add_argument("--batch-size", type=int, default=BATCH_SIZE)
     parser.add_argument("--lr", type=float, default=LEARNING_RATE)

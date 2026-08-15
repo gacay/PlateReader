@@ -15,6 +15,7 @@ pillow>=10.0
 matplotlib>=3.8
 opencv-python>=4.8
 torch>=2.1
+torchvision>=0.16       # v2 transforms used for per-epoch training augmentation
 streamlit>=1.30
 pandas>=2.0
 pytest>=7.4

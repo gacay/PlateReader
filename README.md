@@ -37,32 +37,37 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Then build the data and train, in this order:
-
-```
-python -m src.emnist_loader --download     # 550 MB, a few minutes
-python -m src.generate_plates              # our own plates with known text
-python -m src.emnist_loader --build        # writes data/processed/chars.npz
-python -m src.train --model cnn            # writes models/cnn.pt
-```
-
-Or run all 4 at once:
+Then build the data and train. The one command that does everything (download,
+both datasets, all four models, scoring, log merge) is:
 
 ```
 python scripts/setup_all.py
 ```
 
+If the EMNIST archives are already in `data/raw`, skip the download:
+
+```
+python scripts/setup_all.py --skip-download
+```
+
+Or run the steps by hand:
+
+```
+python -m src.emnist_loader --download      # 550 MB, a few minutes
+python -m src.generate_plates               # our own plates with known text
+python -m src.emnist_loader --emnist        # chars_emnist.npz, handwriting
+python -m src.emnist_loader --plate         # chars_plate_font.npz, plate letters
+python -m src.train --model cnn_plate_font  # models/cnn_plate_font.pt
+```
+
 ### While the download runs
 
-You do not have to wait. This builds a dataset from rendered fonts alone so the
-rest of the pipeline can be tested straight away:
+The plate-font models need no EMNIST, so you can build their data and train them
+while the 550 MB archive is still coming down:
 
 ```
-python -m src.emnist_loader --fonts-only --per-class 300
-python -m src.train --model cnn --epochs 6
+python scripts/setup_all.py --plate-only
 ```
-
-A fonts-only model is for testing the plumbing. It is not the deliverable.
 
 ---
 
@@ -109,7 +114,7 @@ Eight stages. Each takes one thing and hands the next stage another thing.
 | # | Stage | File | In | Out |
 |---|---|---|---|---|
 | 1 | Make plate images | `generate_plates.py` | text we choose | plate pictures plus true text |
-| 2 | Build character data | `emnist_loader.py`, `fonts_dataset.py` | EMNIST plus printed fonts | 36-class train, validation, test sets |
+| 2 | Build character data | `emnist_loader.py`, `fonts_dataset.py` | EMNIST handwriting, and plate-font letters | two 36-class datasets, one per training source |
 | 3 | Threshold | `segment.py` | a plate picture | white characters on black |
 | 4 | Cut | `segment.py` | the black and white plate | character boxes in reading order |
 | 5 | Size and center | `normalize.py` | one character box | a 28 by 28 image in training format |
@@ -133,23 +138,33 @@ gives the rare letters more samples.
 2. ByClass keeps the natural frequency of English text, so there is plenty of E
    and almost no Q. `balance_classes` caps the common ones and repeats the rare
    ones.
-3. EMNIST is handwriting and plates are printed. `fonts_dataset.py` renders
-   printed characters and mixes them in. Train with and without and report both.
+3. EMNIST is handwriting and plates are printed. Rather than mix the two, we
+   keep them apart: `emnist_loader.py --emnist` builds a handwriting-only set and
+   `--plate` builds a plate-font-only set, so we can train one pair of models on
+   each and measure the gap. `fonts_dataset.py` renders the plate-font set.
 
 ---
 
-## Model
+## Models
 
-Two networks. Pick with `--model`.
+Two networks times two training sets makes four models. Pick one with `--model`.
+The name is always `{architecture}_{data}`.
 
-| Name | Shape | Why |
+| Name | Network | Trained on |
 |---|---|---|
-| `mlp` | 784 to 128 to 64 to 36 | The network the team already had. Gives a first number fast. |
-| `cnn` | 2 convolution layers, pooling, 2 fully connected | Keeps the shape of the character. Expected to ship. |
+| `mlp_emnist` | 784 to 128 to 64 to 36 | EMNIST handwriting |
+| `cnn_emnist` | 2 conv layers, pooling, 2 fully connected | EMNIST handwriting |
+| `mlp_plate_font` | 784 to 128 to 64 to 36 | the real plate font |
+| `cnn_plate_font` | 2 conv layers, pooling, 2 fully connected | the real plate font |
 
-Settings live in `src/config.py`. Current values: Adam at a learning rate of
-0.001, batch size 64, 8 epochs, seed 42, negative log likelihood loss paired
-with log softmax.
+The `emnist` pair learns from handwritten characters, the `plate_font` pair from
+characters set in the licence-plate typeface. Comparing the two columns is the
+point: it shows how far handwriting carries you on printed plates, and how much
+the real font buys you. `cnn_plate_font` is the reader we recommend and the
+default everywhere.
+
+Settings live in `src/config.py`: Adam at a learning rate of 0.001, batch size
+64, 8 epochs, seed 42, negative log likelihood loss paired with log softmax.
 
 Change `IMG_SIZE` or `INK_BOX` and you must retrain. The saved weights assume
 them.
@@ -191,7 +206,7 @@ plate-reader/
   data/
     raw/            EMNIST archives, downloaded, not committed
     plates/         generated plates, 1 folder per condition
-    processed/      chars.npz written by the build step
+    processed/      chars_emnist.npz written by the build step
     fonts/          cached rendered characters
   models/           trained weights
   results/          metrics, charts, captures

@@ -10,7 +10,7 @@ into a clean 36-class dataset the model can train on.
 Reads the four raw EMNIST ByClass files, fixes three things about them that
 would otherwise cost a day, mixes in printed-font characters, evens out the
 class counts, splits into train/validation/test, and writes one file:
-`data/processed/chars.npz`.
+`data/processed/chars_emnist.npz`.
 
 ## The 36 classes
 
@@ -61,8 +61,10 @@ seen 40,000 `E` and 900 `Q` will guess `E` far too often.
 ### 3. EMNIST is handwriting; plates are printed
 
 A model trained only on handwriting does worse on printed plate type. This is
-**Spike A** in the kickoff document. The gap is closed by `fonts_dataset.py`
-(below), which renders printed characters and mixes them in.
+**Spike A** in the kickoff document. Instead of mixing the two, we build two
+separate sets: `--emnist` writes the handwriting-only set, and `--plate` writes
+a set rendered by `fonts_dataset.py` in the real plate font. Training one pair
+of models on each set measures the gap rather than papering over it.
 
 ## The build step
 
@@ -77,40 +79,42 @@ A model trained only on handwriting does worse on printed plate type. This is
 6. Mixes in the rendered-font characters (problem 3).
 7. Balances the classes (problem 2).
 8. Splits into train/validation/test with a fixed seed.
-9. Writes `data/processed/chars.npz`.
+9. Writes `data/processed/chars_emnist.npz`.
 
 ```
 # macOS / Linux
 python3 -m src.emnist_loader --download        # get the raw files
-python3 -m src.emnist_loader --build           # assemble chars.npz
+python3 -m src.emnist_loader --emnist           # assemble chars_emnist.npz
 
 # Windows
 python -m src.emnist_loader --download
-python -m src.emnist_loader --build
+python -m src.emnist_loader --emnist
 ```
 
-Flags on `--build`:
+Flags on `--emnist`:
 
 - `--no-fonts` skip the printed characters (to measure the handwriting gap).
 - `--no-balance` skip class balancing.
 - `--drop-lowercase` drop lowercase instead of folding into capitals.
-- `--fonts-only` skip EMNIST entirely and build from rendered fonts (for testing
+- `--plate` skip EMNIST entirely and build from rendered fonts (for testing
   before the download finishes).
 - `--per-class N` rendered samples per class when fonts are used.
 - `--target N` cap/floor each of the 36 classes to N samples when balancing
   (default: the median). Lower it, e.g. `--target 4000`, to keep training on
   real EMNIST to a few minutes.
 
-`load_processed()` reads `chars.npz` back for the training script and raises a
+`load_processed()` reads `chars_emnist.npz` back for the training script and raises a
 clear error if it's missing.
 
 ## The fonts half: `fonts_dataset.py`
 
-EMNIST is handwriting, plates are printed, so we render printed characters and
-stack them onto the EMNIST arrays.
+EMNIST is handwriting, plates are printed, so we render printed characters. These
+become the `chars_plate_font.npz` set the plate-font models train on; they are
+not mixed into the EMNIST set.
 
-- **`available_fonts()`** finds bold sans fonts on the machine, starting with the
-  DejaVu copies inside matplotlib. One font is enough; more adds variety.
+- **`available_fonts()`** returns the real plate typeface
+  (`assets/fonts/LicensePlateUSA.ttf`), and nothing else. Generic fonts were
+  removed so the plate models learn the font they actually have to read.
 - **`render_char(...)`** draws one character white-on-black with a small random
   wobble: a few pixels of shift, a small rotation, sometimes a blur, sometimes
   noise. The wobble matters. Without it, every sample of a class in a font is
@@ -125,7 +129,7 @@ stack them onto the EMNIST arrays.
 
 ## Gotchas
 
-- **`chars.npz` is derived, not source.** If you change the class list, the
+- **`chars_emnist.npz` is derived, not source.** If you change the class list, the
   balancing, or the fonts, rebuild it. Training reads only this file.
 - **The orientation guard needs enough `1` samples** to work; on tiny synthetic
   sets it silently skips (this is intentional and covered by a test).
@@ -134,7 +138,7 @@ stack them onto the EMNIST arrays.
 
 ## Feeds into
 
-`data/processed/chars.npz` → `train.py` (stage 6). The 36-class label order is
+`data/processed/chars_emnist.npz` → `train.py` (stage 6). The 36-class label order is
 shared through `config.py`, so inference decodes predictions the same way.
 
 ## Demo questions this answers

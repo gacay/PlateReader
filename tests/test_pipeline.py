@@ -167,10 +167,22 @@ def test_robust_bundle_beats_otsu_under_glare():
     A saturated glare band merges the letters under global Otsu, so it finds too
     few characters. Adaptive plus glare suppression recovers all of them. This is
     the fix for the DRKBLCK capture in the real-world findings.
-    """
-    from PIL import Image, ImageDraw
 
-    font = find_font(66)
+    This exercises to_binary, not the plate typeface, so it renders on a fixed
+    bundled font (DejaVu Sans Bold) rather than find_font(). That keeps the glare
+    fixture stable and independent of which display font generate_plates uses,
+    since a very condensed plate font packs the letters together and changes the
+    blob count for reasons unrelated to binarization.
+    """
+    from pathlib import Path
+
+    import matplotlib
+    from PIL import Image, ImageDraw, ImageFont
+
+    font = ImageFont.truetype(
+        str(Path(matplotlib.__file__).parent / "mpl-data" / "fonts" / "ttf" / "DejaVuSans-Bold.ttf"),
+        66,
+    )
     img = Image.new("L", (560, 130), 0)                 # black background
     ImageDraw.Draw(img).text((55, 28), "DRKBLCK", font=font, fill=255)  # white text
     arr = np.asarray(img).astype(np.float32)

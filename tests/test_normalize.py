@@ -80,13 +80,46 @@ def test_scale_does_not_matter():
     assert np.abs(small - big).mean() < 0.12
 
 
-def test_polarity_is_fixed_automatically():
-    """Dark ink on a light background is inverted, not read as a blank."""
+def test_polarity_guess_is_opt_in():
+    """
+    The border-vs-mean polarity guess is available on request and still works on
+    a non-box-filling shape: a dark-on-light cross is inverted to match the
+    white-on-black one when assume_ink_on_black=False.
+    """
     white_on_black = make_char()
     black_on_white = 255 - white_on_black
-    a = normalize_char(white_on_black)
-    b = normalize_char(black_on_white)
+    a = normalize_char(white_on_black, assume_ink_on_black=False)
+    b = normalize_char(black_on_white, assume_ink_on_black=False)
     assert np.abs(a - b).mean() < 0.05
+
+
+def test_box_filling_letter_is_not_inverted():
+    """
+    A bold, box-filling white-on-black letter must survive normalize unchanged.
+
+    This is the guard for the M-reads-as-V bug. The strokes of a solid letter run
+    along the edges of its tight crop, so the border is mostly ink and the old
+    auto-guess flipped it; the model then saw the negative space (an inverted M
+    looks like a V, an inverted H like an I). With the pipeline default
+    (assume_ink_on_black=True) the image is trusted and left alone.
+    """
+    # An H-like glyph, white on black: two thick legs touching the left, right,
+    # top and bottom edges, plus a crossbar. Its border is mostly ink, which is
+    # exactly the condition that made the old border-vs-mean guess misfire.
+    glyph = np.zeros((40, 40), dtype=np.uint8)
+    glyph[:, 0:10] = 255       # left leg, full height, touches the edges
+    glyph[:, 30:40] = 255      # right leg, full height, touches the edges
+    glyph[16:24, :] = 255      # crossbar
+
+    border = np.concatenate([glyph[0, :], glyph[-1, :], glyph[:, 0], glyph[:, -1]])
+    # Sanity: this glyph really does trip the old guess (border brighter than mean).
+    assert border.mean() > glyph.mean()
+
+    kept = normalize_char(glyph, assume_ink_on_black=True)      # pipeline default
+    flipped = normalize_char(glyph, assume_ink_on_black=False)  # the old guess
+
+    # The default must NOT reproduce the inverted image the old guess produced.
+    assert np.abs(kept - flipped).mean() > 0.20
 
 
 def test_storage_roundtrip_loses_nothing():

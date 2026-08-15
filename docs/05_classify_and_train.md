@@ -6,7 +6,7 @@
 ## What it does
 
 Defines two neural networks that turn a 28×28 character image into a predicted
-character plus a confidence, and trains them on the `chars.npz` dataset from
+character plus a confidence, and trains them on the `chars_emnist.npz` dataset from
 stage 2. Training writes the best weights to `models/`, a per-epoch log to
 `results/`, and a row in the model comparison table.
 
@@ -46,12 +46,12 @@ Apple MPS, then CPU. Everything here runs fine on a CPU.
 
 ```
 # macOS / Linux
-python3 -m src.train --model cnn
-python3 -m src.train --model mlp --epochs 5
+python3 -m src.train --model cnn_plate_font
+python3 -m src.train --model mlp_emnist --epochs 5
 
 # Windows
-python -m src.train --model cnn
-python -m src.train --model mlp --epochs 5
+python -m src.train --model cnn_plate_font
+python -m src.train --model mlp_emnist --epochs 5
 ```
 
 Flags: `--epochs`, `--batch-size`, `--lr`, `--seed`. Defaults come from
@@ -108,7 +108,7 @@ that shows up directly as wall-clock time.
 - **Epochs.** The MLP's validation accuracy is basically flat after epoch 2, and
   the CNN after a few epochs too, so `--epochs` is the biggest safe lever. For a
   quick iteration, `--epochs 3` roughly halves the time.
-- **Model.** Use `--model mlp` while you're testing plumbing (2 seconds), and
+- **Model.** Use `--model mlp_emnist` while you're testing plumbing (2 seconds), and
   only train the CNN when you need the real number. This is exactly why the MLP
   baseline exists.
 - **Batch size.** `--batch-size` trades memory for speed; larger batches finish
@@ -119,7 +119,7 @@ that shows up directly as wall-clock time.
 `results/train_log_cnn.csv` is currently **empty**, even though the CNN's total
 time is recorded in the comparison table. That means the per-epoch CNN curve was
 lost (most likely a run that was interrupted, since the log is opened in write
-mode at the start and truncates immediately). Re-run `train --model cnn` once
+mode at the start and truncates immediately). Re-run `train --model cnn_plate_font` once
 end to end and the per-epoch log will be repopulated, which you'll want for the
 training-curve chart in the results write-up (PR-10).
 
@@ -135,26 +135,25 @@ machine's log into one `results/` folder and run `python scripts/merge_logs.py`,
 which writes `model_comparison_all_machines.csv` with one row per run. See
 [00_getting_started.md](00_getting_started.md).
 
-### Three models, trained together
+### Four models, trained together
 
-`python scripts/setup_all.py` trains three by default (`--model both`):
+`python scripts/setup_all.py` trains all four. They pair the two architectures
+with the two training sets, so the name is always `{architecture}_{data}`:
 
-- **`mlp`** — the fast fully-connected baseline.
-- **`cnn`** — the shipped model, trained on `chars.npz` (EMNIST handwriting +
-  rendered fonts).
-- **`cnn_font`** — the "CNN (Plate Font)" specialist. Same `PlateCNN`
-  architecture as `cnn`, but trained on a **font-heavy** dataset
-  (`chars_font.npz`) of printed characters only, no handwriting. It exists to
-  read real, printed plate lettering better. Setup builds that dataset
-  (`python -m src.emnist_loader --font-model`) and trains it automatically right
-  after the others.
+- **`mlp_emnist`**, **`cnn_emnist`** — the MLP and the CNN trained on EMNIST
+  handwriting only (`chars_emnist.npz`).
+- **`mlp_plate_font`**, **`cnn_plate_font`** — the same two networks trained on
+  characters set in the real licence-plate font (`chars_plate_font.npz`).
 
-A model's training data, not its shape, is what makes `cnn_font` different:
-`DATASET_FOR_MODEL` in `model.py` points it at `chars_font.npz`, and `train.py`
-loads whichever dataset the model name maps to. Train one on its own with
-`python -m src.train --model cnn_font`. All three are selectable live: the upload
-screen has a model dropdown and the webcam's model box lists CNN, MLP, and
-CNN FONT.
+The training data, not the network shape, is what separates the two columns:
+`DATASET_FOR_MODEL` in `model.py` maps each name to its dataset and `train.py`
+loads whichever one the model name points to. Train one on its own with, say,
+`python -m src.train --model cnn_plate_font`. All four are selectable live: the
+upload screen has a model dropdown and the webcam's model box lists them.
+
+`cnn_plate_font` is the reader we recommend and the default. The `emnist` pair
+is the handwriting baseline it is measured against: handwriting shapes do not
+carry over to printed plates, which is exactly what the comparison shows.
 
 ## Why these settings
 

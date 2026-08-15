@@ -1,10 +1,10 @@
 {
-  "cutoff": 0.99,
-  "share_auto_billed": 0.545,
-  "share_reviewed": 0.455,
-  "wrong_bills_per_year": 72051,
-  "reviews_per_year": 697515,
-  "cost_wrong_bills": 612433.5,
-  "cost_reviews": 62776.35,
-  "total_cost": 675209.85
+  "cutoff": 0.94,
+  "share_auto_billed": 0.523,
+  "share_reviewed": 0.477,
+  "wrong_bills_per_year": 0,
+  "reviews_per_year": 731241,
+  "cost_wrong_bills": 0.0,
+  "cost_reviews": 65811.69,
+  "total_cost": 65811.69
 }

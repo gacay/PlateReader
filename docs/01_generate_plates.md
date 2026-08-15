@@ -67,9 +67,9 @@ one hurts us most:
 
 ## The key functions
 
-- **`find_font(size)`** loads DejaVu Sans Bold, the copy that ships inside
-  matplotlib. No font download step, and the same glyphs on every machine, which
-  matters with five people on three operating systems.
+- **`find_font(size)`** loads the real licence-plate typeface from
+  `assets/fonts/LicensePlateUSA.ttf`. Every plate is drawn in it, so the test
+  plates look like real plates. Generic fonts were removed on purpose.
 - **`random_plate_text(layout, rng)`** builds one plate string from the layout.
 - **`draw_plate(text, font)`** draws one clean plate. Characters are placed one
   at a time so we control the gap between them (`PLATE_CHAR_GAP`, 6 pixels). Too
@@ -82,9 +82,9 @@ one hurts us most:
 - **Character gap is load-bearing.** If you shrink `PLATE_CHAR_GAP` in
   `config.py`, characters may touch and stage 4 will read two characters as one
   blob. That shows up as a cutting error, not a reading error.
-- **Font must exist.** If matplotlib is not installed, `find_font` falls back to
-  common system fonts and, failing that, raises a clear error. Installing
-  matplotlib (it's in `requirements.txt`) is the fix.
+- **Font must exist.** `find_font` raises a clear error if
+  `assets/fonts/LicensePlateUSA.ttf` is missing. There is no fallback: the plate
+  font is the point. See `assets/fonts/NOTICE.md` for the file and its licence.
 - These plates are the **test set for the whole reader**, not training data for
   the model. The model trains on single characters from stage 2. The plates are
   what we score the assembled pipeline against in [08_evaluate.md](08_evaluate.md).

@@ -1,0 +1,7 @@
+condition,plates,cutting_success,character_accuracy,plate_accuracy
+blurred,200,1.0,0.8917,0.46
+clean,200,1.0,0.9108,0.555
+dim,200,1.0,0.9092,0.565
+noisy,200,1.0,0.91,0.525
+tilted,200,1.0,0.8658,0.405
+ALL,1000,1.0,0.8975,0.502

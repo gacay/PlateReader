@@ -1,4 +1,8 @@
 model,parameters,epochs,batch_size,learning_rate,seed,train_size,val_size,test_size,best_val_accuracy,test_accuracy,training_seconds,weights,device,trained_at,git_commit,os,cpu,cores,python,torch,hostname
-cnn_font,1629220,8,64,0.001,42,25920,3240,3240,0.9963,0.9966,260.0,models/cnn_font.pt,cpu,2026-08-14 02:08 UTC,ea9d6c0,Darwin 24.6.0,i386,8,3.11.13,2.2.2,Victorias-MacBook-Pro-53.local
-cnn,1629220,8,64,0.001,42,548094,68511,68511,0.9077,0.9066,7942.8,models/cnn.pt,cpu,2026-08-14 02:04 UTC,ea9d6c0,Darwin 24.6.0,i386,8,3.11.13,2.2.2,Victorias-MacBook-Pro-53.local
-mlp,111076,8,64,0.001,42,548094,68511,68511,0.8607,0.859,181.2,models/mlp.pt,cpu,2026-08-13 23:51 UTC,ea9d6c0,Darwin 24.6.0,i386,8,3.11.13,2.2.2,Victorias-MacBook-Pro-53.local
+cnn_font,1629220,8,64,0.001,42,25920,3240,3240,0.9753,0.9796,30.5,models/cnn_font.pt,mps,2026-08-14 03:38 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+cnn_plate_font,425188,8,64,0.001,42,25920,3240,3240,0.9725,0.9722,52.1,models/cnn_plate_font.pt,mps,2026-08-15 03:01 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+cnn_emnist,425188,8,64,0.001,42,291312,36414,36414,0.9275,0.9293,696.3,models/cnn_emnist.pt,mps,2026-08-15 02:59 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+mlp_plate_font,111076,8,64,0.001,42,25920,3240,3240,0.9262,0.9216,21.8,models/mlp_plate_font.pt,mps,2026-08-15 03:00 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+cnn,1629220,8,64,0.001,42,548094,68511,68511,0.9085,0.9076,643.4,models/cnn.pt,mps,2026-08-14 03:38 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+mlp_emnist,111076,8,64,0.001,42,291312,36414,36414,0.8905,0.8924,242.1,models/mlp_emnist.pt,mps,2026-08-15 02:48 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local
+mlp,111076,8,64,0.001,42,548094,68511,68511,0.8597,0.857,131.2,models/mlp.pt,mps,2026-08-14 03:27 UTC,unknown,Darwin 27.0.0,arm,10,3.14.7,2.13.0,ne0gotenkss-Mac-mini.local

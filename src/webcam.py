@@ -45,6 +45,7 @@ import numpy as np
 from .config import LOW_CONFIDENCE, MODELS as MODELS_DIR, RESULTS, TRUST_CUTOFF
 from .decide import decide
 from .infer import load_model, read_plate
+from .model import DEFAULT_MODEL, MODEL_NAMES
 
 GREEN = (60, 200, 60)
 YELLOW = (40, 200, 240)
@@ -53,7 +54,12 @@ MAGENTA = (255, 0, 255)
 CYAN = (230, 230, 0)
 
 # Short labels for the model dropdown.
-MODEL_LABELS = {"cnn": "CNN", "mlp": "MLP", "cnn_font": "CNN FONT"}
+MODEL_LABELS = {
+    "mlp_emnist": "MLP EMNIST",
+    "cnn_emnist": "CNN EMNIST",
+    "mlp_plate_font": "MLP PLATE",
+    "cnn_plate_font": "CNN PLATE",
+}
 GREY = (170, 170, 170)
 
 
@@ -345,7 +351,7 @@ def digital_zoom(frame, zoom: float):
     return cv2.resize(crop, (w, h), interpolation=cv2.INTER_LINEAR)
 
 
-def run(camera: int = 0, model_name: str = "cnn", expected: int = None,
+def run(camera: int = 0, model_name: str = DEFAULT_MODEL, expected: int = None,
         every: int = 3, window: int = 7, agree: int = 4,
         mirror: bool = True, robust: bool = True, locate: bool = True,
         zoom: float = 2.0) -> None:
@@ -388,7 +394,7 @@ def run(camera: int = 0, model_name: str = "cnn", expected: int = None,
     # The clickable model dropdown. `menu` holds its open/closed state and the
     # clickable regions, refreshed every frame. The mouse callback switches the
     # active model live; both models stay cached in memory, so it is instant.
-    model_choices = ["cnn", "mlp", "cnn_font"]
+    model_choices = list(MODEL_NAMES)
     menu = {"open": False, "rects": {}}
 
     def on_mouse(event, mx, my, flags, param):
@@ -555,7 +561,7 @@ def run(camera: int = 0, model_name: str = "cnn", expected: int = None,
 def main() -> None:
     parser = argparse.ArgumentParser(description="Read plates from a live webcam.")
     parser.add_argument("--camera", type=int, default=0)
-    parser.add_argument("--model", choices=["mlp", "cnn", "cnn_font"], default="cnn")
+    parser.add_argument("--model", choices=MODEL_NAMES, default=DEFAULT_MODEL)
     parser.add_argument("--expected", type=int, default=None,
                         help="expected character count, turns on the fallback split")
     parser.add_argument("--every", type=int, default=3, help="read every Nth frame")

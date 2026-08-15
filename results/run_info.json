@@ -1,10 +1,10 @@
 {
-  "model": "cnn_font",
-  "evaluated_at": "2026-08-14 02:09 UTC",
-  "git_commit": "ea9d6c0",
+  "model": "cnn_plate_font",
+  "evaluated_at": "2026-08-15 03:01 UTC",
+  "git_commit": "unknown",
   "condition_filter": "all",
   "plates_scored": 1000,
-  "overall_character_accuracy": 0.9077,
-  "overall_plate_accuracy": 0.557,
+  "overall_character_accuracy": 0.9848,
+  "overall_plate_accuracy": 0.912,
   "overall_cutting_success": 1.0
 }

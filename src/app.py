@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.config import LOW_CONFIDENCE, PLATES, RESULTS, TRUST_CUTOFF  # noqa: E402
 from src.decide import decide  # noqa: E402
 from src.infer import read_plate  # noqa: E402
+from src.model import DEFAULT_MODEL, MODEL_NAMES  # noqa: E402
 from src.segment import draw_boxes  # noqa: E402
 from src.webcam import render_plate_banner  # noqa: E402  shared plate look with the live demo
 
@@ -125,29 +126,28 @@ st.caption(
 with st.sidebar:
     st.header("Settings")
     model_name = st.selectbox(
-        "Model", ["cnn", "mlp", "cnn_font"], index=0,
-        format_func=lambda m: {"cnn": "CNN", "mlp": "MLP",
-                               "cnn_font": "CNN (Plate Font)"}.get(m, m))
+        "Model", MODEL_NAMES, index=MODEL_NAMES.index(DEFAULT_MODEL),
+        format_func=lambda m: {
+            "mlp_emnist": "MLP · EMNIST (handwriting)",
+            "cnn_emnist": "CNN · EMNIST (handwriting)",
+            "mlp_plate_font": "MLP · Plate font",
+            "cnn_plate_font": "CNN · Plate font",
+        }.get(m, m))
     cutoff = st.slider("Trust cutoff", 0.50, 0.99, float(TRUST_CUTOFF), 0.01,
                        help="Reads at or above this confidence are billed automatically.")
     expected = st.number_input("Expected characters (0 means no expectation)",
                                min_value=0, max_value=12, value=0)
-    robust = st.checkbox(
-        "Robust binarization (adaptive + glare suppression)",
-        value=False,
-        help="Turn on for photos with uneven light, glare, or gradient/coloured "
-             "backgrounds. Off is best for clean scans.")
     locate = st.checkbox(
         "Locate plate first",
         value=False,
         help="Find the plate rectangle inside the image and read only there. Turn "
              "on when the picture has clutter (fingers, background) around the plate.")
     auto_thresh = st.checkbox(
-        "Auto threshold (try both, keep the better read)",
-        value=False,
-        help="Runs plain and robust binarization and keeps whichever gives the "
-             "fuller, more confident read. Saves toggling by hand.")
-    show_debug = st.checkbox("Show the black and white view", value=False)
+        "Headline uses the better of the two reads",
+        value=True,
+        help="The panels below always show both plain and robust binarization. "
+             "With this on, the headline read and billing decision use whichever of "
+             "the two is fuller and more confident. Off uses the plain read.")
 
     st.divider()
     st.subheader("No file handy?")
@@ -248,28 +248,34 @@ with frame_right:
                      interpolation=cv2.INTER_NEAREST)
     show_image(big, caption="Framed plate (this is what gets scanned)")
 
+# Read the crop both ways, always. The two panels below show each one; the
+# headline uses the better of the two when auto_thresh is on, else the plain read.
 exp = expected if expected > 0 else None
+read_plain = read_plate(crop, model_name, exp, robust=False, locate=locate)
+read_robust = read_plate(crop, model_name, exp, robust=True, locate=locate)
 if auto_thresh:
-    cands = [read_plate(crop, model_name, exp, robust=r, locate=locate)
-             for r in (False, True)]
-    read = max(cands, key=lambda rd: (len(rd.text) >= 4, round(rd.plate_confidence, 3)))
+    read = max((read_plain, read_robust),
+               key=lambda rd: (len(rd.text) >= 4, round(rd.plate_confidence, 3)))
 else:
-    read = read_plate(crop, model_name, exp, robust=robust, locate=locate)
+    read = read_plain
 call = decide(read.text, read.plate_confidence, cutoff, read.used_fallback, exp)
 
-# Headline: the detected plate rendered the same way the live webcam draws it,
-# with the decision and the plate confidence right beside it. This is the part a
-# reviewer looks at first, so it leads.
+# Headline: the plate, the read, and the decision, all at the top. This is the
+# part a reviewer looks at first, so it leads.
 st.divider()
-hero_plate, hero_call = st.columns([3, 2])
+hero_plate, hero_read = st.columns([3, 2])
 
 with hero_plate:
     plate_img = render_plate_banner(720, read.text or "------",
                                     call.action == "bill", height=180)
     show_image(plate_img, channels="BGR")
 
-with hero_call:
-    st.metric("Plate confidence (lowest character)", f"{read.plate_confidence:.3f}")
+with hero_read:
+    st.markdown(f"## `{read.display()}`")
+    m1, m2, m3 = st.columns(3)
+    m1.metric("Plate confidence", f"{read.plate_confidence:.3f}")
+    m2.metric("Mean confidence", f"{read.mean_confidence:.3f}")
+    m3.metric("Characters", len(read.text))
     if call.action == "bill":
         st.success(f"BILL automatically — {call.reason}")
     else:
@@ -277,26 +283,29 @@ with hero_call:
     if read.used_fallback:
         st.error("Cutting fell back to equal columns. Treat this read with care.")
 
-    threshold_mode = "auto" if auto_thresh else ("robust" if robust else "plain")
+    threshold_mode = "auto" if auto_thresh else "plain"
     if st.button("Save this analysis"):
         folder = save_analysis(image, crop, read, call, source, model_name, threshold_mode)
         st.success(f"Saved to results/captures/{folder.name}")
 
+# What the reader saw, both ways side by side, each with the black and white view
+# the model actually read. No toggle: you see the plain and the robust result at
+# once and can tell which one the picture needs.
 st.divider()
-left, right = st.columns([3, 2])
+st.subheader("What the reader saw")
+st.caption("The same framed plate read two ways. Default (Otsu) on the left, "
+           "robust (adaptive threshold plus glare suppression) on the right. Each "
+           "shows the boxes it found and the black and white image the model read.")
 
-with left:
-    st.subheader("What the reader saw")
-    labels = [f"{c}" for c in read.text]
-    show_image(draw_boxes(crop, read.boxes, labels), caption=source, channels="BGR")
-    if show_debug and read.binary is not None:
-        show_image(read.binary, caption="After thresholding")
-
-with right:
-    st.subheader("The read")
-    st.markdown(f"## `{read.display()}`")
-    st.metric("Mean confidence", f"{read.mean_confidence:.3f}")
-    st.metric("Characters found", len(read.text))
+saw_left, saw_right = st.columns(2)
+for panel, title, rd in ((saw_left, "Default", read_plain),
+                         (saw_right, "Robust binarization", read_robust)):
+    with panel:
+        st.markdown(f"**{title}** — `{rd.display()}`  ·  conf {rd.plate_confidence:.2f}")
+        labels = [f"{c}" for c in rd.text]
+        show_image(draw_boxes(crop, rd.boxes, labels), channels="BGR")
+        if rd.binary is not None:
+            show_image(rd.binary, caption="Black and white (what the model read)")
 
 st.divider()
 st.subheader("Character by character")

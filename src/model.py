@@ -11,7 +11,9 @@ PlateCNN is the one we expect to ship. Convolution keeps the shape of the
 character instead of flattening it away, which usually beats a plain network on
 images by a wide margin.
 
-Both end in log_softmax and pair with NLLLoss.
+Both return raw logits and pair with CrossEntropyLoss (log_softmax + NLLLoss
+in one, more numerically stable). infer.py runs softmax explicitly to turn
+the logits into confidences.
 """
 
 import torch
@@ -39,17 +41,23 @@ class PlateMLP(nn.Module):
         x = x.view(-1, IMG_SIZE * IMG_SIZE)
         x = F.relu(self.input(x))
         x = F.relu(self.hidden(x))
-        return F.log_softmax(self.output(x), dim=1)
+        return self.output(x)
 
 
 class PlateCNN(nn.Module):
     """
-    2 convolution layers, pooling, then 2 fully connected layers.
+    2 conv blocks (conv -> batchnorm -> relu -> pool), then 2 fully connected
+    layers.
 
     conv1 learns edges and strokes. conv2 combines them into parts of
-    characters, like the closed loop in an 8. Pooling halves the picture to 14
-    by 14, which cuts the work and makes the network less fussy about a
-    character sitting 1 pixel to the left.
+    characters, like the closed loop in an 8. Pooling AFTER each conv (not
+    just once at the end) cuts the picture to 7x7 before the flatten, which
+    shrinks the fc1 matrix from 1.6M parameters to ~400k. Fewer parameters,
+    less overfitting, faster training.
+
+    Batch normalization after each conv keeps activations well-scaled through
+    training. It usually gives a percent or two on top of a plain conv stack
+    and is essentially free.
 
     Dropout turns off a share of the neurons during training so the network
     cannot lean on any single one. It is switched off automatically at
@@ -59,40 +67,71 @@ class PlateCNN(nn.Module):
     def __init__(self, num_classes: int = NUM_CLASSES):
         super().__init__()
         self.conv1 = nn.Conv2d(1, 32, kernel_size=3, padding=1)
+        self.bn1 = nn.BatchNorm2d(32)
         self.conv2 = nn.Conv2d(32, 64, kernel_size=3, padding=1)
+        self.bn2 = nn.BatchNorm2d(64)
         self.pool = nn.MaxPool2d(2, 2)
         self.drop1 = nn.Dropout(0.25)
-        self.fc1 = nn.Linear(64 * (IMG_SIZE // 2) * (IMG_SIZE // 2), 128)
+        # After two pool steps the 28x28 input is 7x7, times 64 channels
+        self.fc1 = nn.Linear(64 * (IMG_SIZE // 4) * (IMG_SIZE // 4), 128)
         self.drop2 = nn.Dropout(0.5)
         self.fc2 = nn.Linear(128, num_classes)
 
     def forward(self, x):
         x = x.view(-1, 1, IMG_SIZE, IMG_SIZE)
-        x = F.relu(self.conv1(x))
-        x = F.relu(self.conv2(x))
-        x = self.pool(x)
+        x = self.pool(F.relu(self.bn1(self.conv1(x))))    # 28 -> 14
+        x = self.pool(F.relu(self.bn2(self.conv2(x))))    # 14 -> 7
         x = self.drop1(x)
         x = torch.flatten(x, 1)
         x = F.relu(self.fc1(x))
         x = self.drop2(x)
-        return F.log_softmax(self.fc2(x), dim=1)
+        return self.fc2(x)
 
 
-# cnn_font is the same PlateCNN architecture as cnn. What makes it the "plate
-# font" specialist is its training data, not its shape: it trains on a font-heavy
-# dataset (data/processed/chars_font.npz) that emphasises printed fonts over
-# EMNIST handwriting. See train.py and emnist_loader.py.
-MODELS = {"mlp": PlateMLP, "cnn": PlateCNN, "cnn_font": PlateCNN}
+# We train four models on purpose. They pair each of the two architectures with
+# each of the two training sets, so the results table answers one clean question:
+# for reading plate characters, does the network shape matter more, or the data it
+# learned from? The name is always {architecture}_{data}.
+#
+#   mlp_emnist       MLP  trained on EMNIST handwriting  (chars_emnist.npz)
+#   cnn_emnist       CNN  trained on EMNIST handwriting  (chars_emnist.npz)
+#   mlp_plate_font   MLP  trained on plate-font letters  (chars_plate_font.npz)
+#   cnn_plate_font   CNN  trained on plate-font letters  (chars_plate_font.npz)
+#
+# The two "emnist" models learn from handwritten characters; the two "plate_font"
+# models learn from characters rendered in the real licence-plate typeface. The
+# gap between the two columns is the whole point: handwriting does not transfer to
+# printed plates the way a plate font does.
+ARCHITECTURE = {
+    "mlp_emnist": PlateMLP,
+    "cnn_emnist": PlateCNN,
+    "mlp_plate_font": PlateMLP,
+    "cnn_plate_font": PlateCNN,
+}
 
-# The dataset each model trains on, relative to data/processed.
-DATASET_FOR_MODEL = {"cnn_font": "chars_font.npz"}   # everything else: chars.npz
+# The dataset each model trains on, relative to data/processed. Built by
+# emnist_loader.py (--emnist and --plate).
+DATASET_FOR_MODEL = {
+    "mlp_emnist": "chars_emnist.npz",
+    "cnn_emnist": "chars_emnist.npz",
+    "mlp_plate_font": "chars_plate_font.npz",
+    "cnn_plate_font": "chars_plate_font.npz",
+}
+
+# One list every other module imports for its --model choices, so the set of
+# models is defined here and nowhere else.
+MODEL_NAMES = list(ARCHITECTURE)
+
+# The reader we recommend and default to everywhere: the CNN trained on the plate
+# font. It is the one that actually reads real plates well.
+DEFAULT_MODEL = "cnn_plate_font"
 
 
-def build_model(name: str = "cnn", num_classes: int = NUM_CLASSES) -> nn.Module:
+def build_model(name: str = DEFAULT_MODEL, num_classes: int = NUM_CLASSES) -> nn.Module:
     """Create a model by name. Raises on an unknown name rather than guessing."""
-    if name not in MODELS:
-        raise ValueError(f"Unknown model '{name}'. Choose from: {list(MODELS)}")
-    return MODELS[name](num_classes)
+    if name not in ARCHITECTURE:
+        raise ValueError(f"Unknown model '{name}'. Choose from: {MODEL_NAMES}")
+    return ARCHITECTURE[name](num_classes)
 
 
 def count_parameters(model: nn.Module) -> int:

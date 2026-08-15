@@ -24,47 +24,31 @@ from .config import CLASSES, FONT_CHARS, NUM_CLASSES, SEED
 RENDER_SIZE = 64  # rendered large, then handed to normalize_char like any crop
 
 
+PLATE_FONT = "assets/fonts/LicensePlateUSA.ttf"
+
+
 def available_fonts() -> List[Path]:
     """
-    Find bold sans fonts on this machine.
+    The font the character training set is rendered in: the real plate typeface.
 
-    We start with the DejaVu copies inside matplotlib, which exist everywhere
-    matplotlib is installed, then add common system fonts if they happen to be
-    there. More fonts means more variety, but 1 is enough to run.
+    We train the plate models on the exact licence-plate font, and nothing else.
+    Generic sans fonts (DejaVu, Arial) were removed on purpose: a handwriting
+    baseline already comes from EMNIST, and mixing in generic printed fonts only
+    blurred the comparison we care about (handwriting vs real plate lettering).
+
+    Returns a one-item list so callers that expect several fonts still work.
+    Raises if the .ttf is missing, because there is no sensible fallback: the
+    whole point of these models is that they learn this font.
     """
-    import matplotlib
+    from .config import ROOT
 
-    mpl_ttf = Path(matplotlib.__file__).parent / "mpl-data" / "fonts" / "ttf"
-    candidates = [
-        mpl_ttf / "DejaVuSans-Bold.ttf",
-        mpl_ttf / "DejaVuSansMono-Bold.ttf",
-        mpl_ttf / "DejaVuSans.ttf",
-        mpl_ttf / "DejaVuSerif-Bold.ttf",
-        # Linux
-        Path("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"),
-        Path("/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf"),
-        Path("/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf"),
-        Path("/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf"),
-        # Windows
-        Path("C:/Windows/Fonts/arialbd.ttf"),
-        Path("C:/Windows/Fonts/ariblk.ttf"),          # Arial Black
-        Path("C:/Windows/Fonts/consolab.ttf"),
-        Path("C:/Windows/Fonts/impact.ttf"),
-        Path("C:/Windows/Fonts/bahnschrift.ttf"),     # DIN-like, close to plate fonts
-        Path("C:/Windows/Fonts/framd.ttf"),           # Franklin Gothic
-        # macOS
-        Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
-        Path("/System/Library/Fonts/Supplemental/Arial Black.ttf"),
-        Path("/System/Library/Fonts/Supplemental/Arial Narrow Bold.ttf"),
-        Path("/System/Library/Fonts/Supplemental/Courier New Bold.ttf"),
-        Path("/System/Library/Fonts/Supplemental/Impact.ttf"),
-        Path("/System/Library/Fonts/HelveticaNeue.ttc"),
-        Path("/System/Library/Fonts/SFNSMono.ttf"),
-    ]
-    found = [p for p in candidates if p.exists()]
-    if not found:
-        raise FileNotFoundError("No fonts found. Install matplotlib.")
-    return found
+    plate_font = ROOT / PLATE_FONT
+    if not plate_font.exists():
+        raise FileNotFoundError(
+            f"Plate font not found at {plate_font}.\n"
+            "Put LicensePlateUSA.ttf in assets/fonts/ (see assets/fonts/NOTICE.md)."
+        )
+    return [plate_font]
 
 
 def render_char(char: str, font_path: Path, size: int, rng: np.random.Generator) -> np.ndarray:
@@ -85,6 +69,20 @@ def render_char(char: str, font_path: Path, size: int, rng: np.random.Generator)
     x = (canvas - w) // 2 - box[0] + int(rng.integers(-2, 3))
     y = (canvas - h) // 2 - box[1] + int(rng.integers(-2, 3))
     draw.text((x, y), char, font=font, fill=255)
+
+    # Squeeze the width sometimes. Real plate fonts are tall and condensed, far
+    # narrower than DejaVu or Arial, so a plate M or V arrives much thinner than
+    # anything the model would otherwise see. normalize_char preserves aspect
+    # ratio (on purpose, so a 1 does not become an 8), which means a narrow letter
+    # stays narrow all the way to the model. Without narrow samples in training,
+    # a condensed V collapses to a Y and a condensed M to an X or H. Rendering
+    # each class at a range of widths puts those shapes in distribution.
+    squeeze = float(rng.uniform(0.55, 1.0))
+    if squeeze < 0.98:
+        new_w = max(1, int(round(canvas * squeeze)))
+        narrowed = img.resize((new_w, canvas), resample=Image.BILINEAR)
+        img = Image.new("L", (canvas, canvas), color=0)
+        img.paste(narrowed, ((canvas - new_w) // 2, 0))
 
     angle = float(rng.uniform(-7, 7))
     img = img.rotate(angle, resample=Image.BICUBIC, fillcolor=0)
@@ -133,9 +131,16 @@ def build(per_class: int = 500, seed: int = SEED) -> Tuple[np.ndarray, np.ndarra
     return images, labels
 
 
+def _font_tag() -> str:
+    """A short id for the current training font, used in the cache filename so a
+    font switch makes a new cache instead of silently reusing the old renders."""
+    stem = available_fonts()[0].stem.lower()
+    return "".join(c for c in stem if c.isalnum()) or "font"
+
+
 def load_or_build(per_class: int = 500, seed: int = SEED) -> Tuple[np.ndarray, np.ndarray]:
     """Read the cached render if it exists, otherwise make it and cache it."""
-    path = FONT_CHARS / f"font_chars_{per_class}.npz"
+    path = FONT_CHARS / f"font_chars_{_font_tag()}_{per_class}.npz"
     if path.exists():
         d = np.load(path)
         return d["images"], d["labels"]

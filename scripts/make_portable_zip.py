@@ -20,7 +20,7 @@ Cross-platform: pure standard library, so it runs the same on macOS and Windows.
 
 Run:
     python scripts/make_portable_zip.py                  # keeps weights + captures
-    python scripts/make_portable_zip.py --with-dataset   # + chars.npz and plates (team validation)
+    python scripts/make_portable_zip.py --with-dataset   # + processed datasets and plates (team validation)
     python scripts/make_portable_zip.py --minimal        # code and docs only
     python scripts/make_portable_zip.py --out C:\\Users\\me\\Desktop\\plate-reader.zip
 """
@@ -104,7 +104,7 @@ def main() -> None:
               "generated plates, processed tensors, cached fonts, weights, and captures.")
     elif args.with_dataset:
         print("Team-validation bundle: kept weights, captures, the built character "
-              "set (chars.npz), and the generated plates, so training and evaluation "
+              "sets (chars_emnist.npz, chars_plate_font.npz), and the generated plates, so training and evaluation "
               "reproduce exactly. Excluded only the EMNIST archives and cached fonts "
               "(both regenerable / re-downloadable).")
     else:
